@@ -6,6 +6,7 @@ version: 0.1.0
 homepage: https://carp.dk
 repository: https://github.com/carp-dk/carp-surveys-library-package
 issue_tracker: https://github.com/carp-dk/carp-surveys-library-package/issues
+documentation: https://docs.carp.dk/docs/flutter-plugins/surveys-library
 topics:
   - survey
   - questionnaire

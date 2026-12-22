@@ -5,8 +5,8 @@
 
 20 surveys in 9 categories.
 What the language statuses mean is explained in
-[translations](../translations.md), and how the categories work in
-[categories](../categories.md).
+[localization](https://docs.carp.dk/docs/flutter-plugins/surveys-library/localization#translation-status), and how the
+categories work in [surveys](https://docs.carp.dk/docs/flutter-plugins/surveys-library/surveys#categories).
 
 ## Well-being and quality of life
 

@@ -6,7 +6,8 @@
 The code of this package has the [MIT licence](LICENSE). The questionnaires do
 not: each one is under the terms below, and so are its texts in
 `assets/lang/`. How these terms were checked, and which surveys are left
-out because of their terms, is in [licensing](doc/licensing.md).
+out because of their terms, is in
+[licensing](https://docs.carp.dk/docs/flutter-plugins/surveys-library/licensing).
 
 | Survey | Terms | Commercial use | Credit |
 | --- | --- | --- | --- |

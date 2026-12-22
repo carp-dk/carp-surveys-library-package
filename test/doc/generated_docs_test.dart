@@ -12,7 +12,6 @@ import 'render_survey_page.dart';
 void main() {
   final pages = {
     'SURVEY_LICENSES.md': renderLicenses(CarpSurveys.catalog),
-    'doc/references.md': renderReferences(CarpSurveys.catalog),
     'doc/surveys/README.md': renderCatalog(CarpSurveys.catalog),
     for (final survey in CarpSurveys.all)
       'doc/surveys/${survey.id}.md': renderSurveyPage(survey),
