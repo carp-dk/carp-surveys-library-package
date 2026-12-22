@@ -1,0 +1,13 @@
+{
+  "survey.phq4.title": "Cuestionario de salud del paciente (PHQ-4)",
+  "survey.phq4.description": "Cuatro preguntas sobre cómo se ha sentido durante las últimas 2 semanas.",
+  "survey.phq4.introduction": "Durante las últimas 2 semanas ¿con qué frecuencia le ha molestado alguno de los siguientes problemas?",
+  "survey.phq4.items.1": "Sentirse nervioso/a, angustiado/a o muy tenso/a",
+  "survey.phq4.items.2": "Ser incapaz de dejar de preocuparse o de controlar la preocupación",
+  "survey.phq4.items.3": "Sensación de estar decaído/a, deprimido/a o desesperanzado/a",
+  "survey.phq4.items.4": "Poco interés o alegría por hacer cosas",
+  "survey.phq4.options.0": "Nunca",
+  "survey.phq4.options.1": "Varios días",
+  "survey.phq4.options.2": "Más de la mitad de los días",
+  "survey.phq4.options.3": "Casi cada día"
+}

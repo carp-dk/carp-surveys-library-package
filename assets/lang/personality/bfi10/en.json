@@ -1,0 +1,20 @@
+{
+  "survey.bfi10.title": "Personality Survey",
+  "survey.bfi10.description": "Ten statements about your personality.",
+  "survey.bfi10.introduction": "How well do the following statements describe your personality?",
+  "survey.bfi10.items.1": "I see myself as someone who is reserved.",
+  "survey.bfi10.items.2": "I see myself as someone who is generally trusting.",
+  "survey.bfi10.items.3": "I see myself as someone who tends to be lazy.",
+  "survey.bfi10.items.4": "I see myself as someone who is relaxed, handles stress well.",
+  "survey.bfi10.items.5": "I see myself as someone who has few artistic interests.",
+  "survey.bfi10.items.6": "I see myself as someone who is outgoing, sociable.",
+  "survey.bfi10.items.7": "I see myself as someone who tends to find fault with others.",
+  "survey.bfi10.items.8": "I see myself as someone who does a thorough job.",
+  "survey.bfi10.items.9": "I see myself as someone who gets nervous easily.",
+  "survey.bfi10.items.10": "I see myself as someone who has an active imagination.",
+  "survey.bfi10.options.1": "Disagree strongly",
+  "survey.bfi10.options.2": "Disagree a little",
+  "survey.bfi10.options.3": "Neither agree nor disagree",
+  "survey.bfi10.options.4": "Agree a little",
+  "survey.bfi10.options.5": "Agree strongly"
+}

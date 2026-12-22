@@ -1,0 +1,16 @@
+{
+  "survey.gad7.title": "Cuestionario de ansiedad (GAD-7)",
+  "survey.gad7.description": "Siete preguntas sobre cómo se ha sentido durante las últimas 2 semanas.",
+  "survey.gad7.introduction": "En los últimos 14 días, ¿con qué frecuencia le han supuesto una molestia los siguientes problemas?",
+  "survey.gad7.items.1": "Sentirse nervioso/a, angustiado/a o muy tenso/a",
+  "survey.gad7.items.2": "Ser incapaz de dejar de preocuparse o de controlar la preocupación",
+  "survey.gad7.items.3": "Preocuparse demasiado por diferentes cuestiones",
+  "survey.gad7.items.4": "Tener problemas para relajarse",
+  "survey.gad7.items.5": "Estar tan inquieto/a que le resulta difícil permanecer sentado/a",
+  "survey.gad7.items.6": "Enfadarse o irritarse con facilidad",
+  "survey.gad7.items.7": "Sentir miedo de que algo terrible pueda ocurrir",
+  "survey.gad7.options.0": "Nunca",
+  "survey.gad7.options.1": "Varios días",
+  "survey.gad7.options.2": "Más de la mitad de los días",
+  "survey.gad7.options.3": "Casi cada día"
+}

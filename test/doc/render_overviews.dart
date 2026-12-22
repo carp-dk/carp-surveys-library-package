@@ -82,8 +82,8 @@ $generatedNote
 # Survey licences
 
 The code of this package has the [MIT licence](LICENSE). The questionnaires do
-not: each one is under the terms below, and so are its files in
-`assets/translations/`. How these terms were checked, and which surveys are left
+not: each one is under the terms below, and so are its texts in
+`assets/lang/`. How these terms were checked, and which surveys are left
 out because of their terms, is in [licensing](doc/licensing.md).
 
 ${table(['Survey', 'Terms', 'Commercial use', 'Credit'], rows)}

@@ -7,7 +7,8 @@ surveys in your study without typing them in again.
 Every survey comes with:
 
 - **the questions**, with the wording and answer values of the published form,
-- **translations**, each marked as official, used in a study, or a draft,
+- **translations**, each marked as official, used in a study, or a draft. The texts of
+  your app or study come first, and the library fills in the rest,
 - **scoring**, if the instrument has scores,
 - **its source**: references, terms of use, and how the app version differs from
   the paper form.
@@ -41,17 +42,20 @@ Add the package:
 ```yaml
 dependencies:
   carp_surveys_library_package: ^0.1.0
-  research_package: ^4.0.2
+  research_package: ^4.0.2 # 2.4 and newer work
 ```
 
-Load the texts, next to the ones of your app:
+Load the texts, together with the ones of your app:
 
 ```dart
 MaterialApp(
   localizationsDelegates: [
     RPLocalizationsDelegate(loaders: [
-      const SurveyLocalizationLoader(),
-      const AssetLocalizationLoader(), // your own texts, if you have any
+      const SurveyLocalizationLoader(
+        // Your own loaders, such as the one which downloads the translations
+        // of a study. Their texts win over the ones of the library.
+        appLoaders: [AssetLocalizationLoader()],
+      ),
     ]),
     ...GlobalMaterialLocalizations.delegates,
   ],
@@ -82,7 +86,9 @@ CarpSurveys.catalog.byId('phq9');
 ```
 
 [Using the surveys](doc/using-surveys.md) shows how to put them in a CARP study
-protocol, change a text, or add a survey of your own.
+protocol, or add a survey of your own. [Translations in apps and
+studies](doc/study-translations.md) shows how to create the translation files a study
+uploads.
 
 ## Before you use a survey in a study
 
@@ -99,13 +105,16 @@ protocol, change a text, or add a survey of your own.
 | | |
 | --- | --- |
 | [Using the surveys](doc/using-surveys.md) | In an app, a protocol or a CARP study |
+| [Translations in apps and studies](doc/study-translations.md) | Which text is shown, and what to upload |
 | [Moving to the library](doc/migration.md) | From surveys copied between studies |
 | [Categories](doc/categories.md) | How surveys are grouped |
 | [Translations](doc/translations.md) | How to add or improve a language |
 | [Adding a survey](doc/adding-a-survey.md) | Step by step |
+| [Images, video and sound](doc/media.md) | How to use them in a survey |
 | [Licensing](doc/licensing.md) | What can be included, and what is left out |
 | [References](doc/references.md) | Where the surveys come from |
-| [Contributing](CONTRIBUTING.md) | Setup, checks and releases |
+| [Contributing](CONTRIBUTING.md) | Setup and checks |
+| [Releasing](doc/releasing.md) | New versions, and the setup of pub.dev and GitHub |
 
 ## Licence
 

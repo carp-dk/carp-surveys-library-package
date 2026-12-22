@@ -1,8 +1,0 @@
-{
-  "title": "Encuesta sobre el estrés",
-  "description": "Cuéntanos cuál es tu nivel de estrés.",
-  "introduction": "Una pregunta sobre el estrés que sientes hoy.",
-  "items": {
-    "level": "En una escala del 0 al 10, donde 0 significa ningún estrés y 10 significa el mayor estrés que hayas sentido, ¿cómo valorarías tu nivel de estrés hoy?"
-  }
-}

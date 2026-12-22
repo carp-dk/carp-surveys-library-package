@@ -1,5 +1,6 @@
 import 'survey_category.dart';
 import 'survey_license.dart';
+import 'survey_media.dart';
 import 'survey_reference.dart';
 import 'survey_translation.dart';
 
@@ -16,6 +17,7 @@ class SurveyMetadata {
     required this.expire,
     this.sharedCategories = const {},
     this.translations = const [SurveyTranslation.originalEnglish()],
+    this.media = const [],
     this.recallPeriod,
     this.adaptations = const [],
     this.safetyNotice,
@@ -44,6 +46,9 @@ class SurveyMetadata {
 
   /// The languages the survey is available in.
   final List<SurveyTranslation> translations;
+
+  /// The images, videos and sounds the survey uses.
+  final List<SurveyMedia> media;
 
   /// How long it typically takes to fill in the survey.
   final int minutesToComplete;

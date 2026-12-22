@@ -1,0 +1,16 @@
+{
+  "survey.who5.title": "WHO-5 Fragebogen zum Wohlbefinden",
+  "survey.who5.description": "Fünf Aussagen zu Ihrem Wohlbefinden in den letzten zwei Wochen.",
+  "survey.who5.introduction": "Die folgenden Aussagen betreffen Ihr Wohlbefinden in den letzten zwei Wochen. Bitte wählen Sie bei jeder Aussage die Antwort, die Ihrer Meinung nach am besten beschreibt, wie Sie sich in den letzten zwei Wochen gefühlt haben.",
+  "survey.who5.items.1": "In den letzten zwei Wochen war ich froh und guter Laune",
+  "survey.who5.items.2": "In den letzten zwei Wochen habe ich mich ruhig und entspannt gefühlt",
+  "survey.who5.items.3": "In den letzten zwei Wochen habe ich mich energisch und aktiv gefühlt",
+  "survey.who5.items.4": "In den letzten zwei Wochen habe ich mich beim Aufwachen frisch und ausgeruht gefühlt",
+  "survey.who5.items.5": "In den letzten zwei Wochen war mein Alltag voller Dinge, die mich interessieren",
+  "survey.who5.options.5": "Die ganze Zeit",
+  "survey.who5.options.4": "Meistens",
+  "survey.who5.options.3": "Etwas mehr als die Hälfte der Zeit",
+  "survey.who5.options.2": "Etwas weniger als die Hälfte der Zeit",
+  "survey.who5.options.1": "Ab und zu",
+  "survey.who5.options.0": "Zu keinem Zeitpunkt"
+}

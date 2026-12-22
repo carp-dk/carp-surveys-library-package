@@ -1,0 +1,14 @@
+{
+  "app.title": "Surveys",
+  "survey.audit.description": "Ten questions about alcohol. This text comes from the example app.",
+
+  "survey.mood.title": "Mood",
+  "survey.mood.description": "One question about how you feel right now.",
+  "survey.mood.introduction": "Choose the picture which fits best.",
+  "survey.mood.items.now": "How do you feel right now?",
+  "survey.mood.options.1": "Very bad",
+  "survey.mood.options.2": "Bad",
+  "survey.mood.options.3": "Neither good nor bad",
+  "survey.mood.options.4": "Good",
+  "survey.mood.options.5": "Very good"
+}

@@ -1,0 +1,16 @@
+{
+  "survey.who5.title": "WHO-5 Trivselsindeks",
+  "survey.who5.description": "Fem udsagn om, hvordan du har haft det de seneste to uger.",
+  "survey.who5.introduction": "Vælg venligst ved hvert af de 5 udsagn det svar, der kommer tættest på, hvordan du har følt dig i de seneste to uger.",
+  "survey.who5.items.1": "I de sidste 2 uger har jeg været glad og i godt humør",
+  "survey.who5.items.2": "I de sidste 2 uger har jeg følt mig rolig og afslappet",
+  "survey.who5.items.3": "I de sidste 2 uger har jeg følt mig aktiv og energisk",
+  "survey.who5.items.4": "I de sidste 2 uger er jeg vågnet frisk og udhvilet",
+  "survey.who5.items.5": "I de sidste 2 uger har min dagligdag været fyldt med ting der interesserer mig",
+  "survey.who5.options.5": "Hele tiden",
+  "survey.who5.options.4": "Det meste af tiden",
+  "survey.who5.options.3": "Lidt mere end halvdelen af tiden",
+  "survey.who5.options.2": "Lidt mindre end halvdelen af tiden",
+  "survey.who5.options.1": "Lidt af tiden",
+  "survey.who5.options.0": "På intet tidspunkt"
+}

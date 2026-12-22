@@ -1,0 +1,19 @@
+{
+  "survey.rses.title": "Self-Esteem Scale",
+  "survey.rses.description": "Ten statements about your general feelings about yourself.",
+  "survey.rses.introduction": "Below is a list of statements dealing with your general feelings about yourself. Please indicate how strongly you agree or disagree with each statement.",
+  "survey.rses.items.1": "On the whole, I am satisfied with myself.",
+  "survey.rses.items.2": "At times, I think I am no good at all.",
+  "survey.rses.items.3": "I feel that I have a number of good qualities.",
+  "survey.rses.items.4": "I am able to do things as well as most other people.",
+  "survey.rses.items.5": "I feel I do not have much to be proud of.",
+  "survey.rses.items.6": "I certainly feel useless at times.",
+  "survey.rses.items.7": "I feel that I'm a person of worth, at least on an equal plane with others.",
+  "survey.rses.items.8": "I wish I could have more respect for myself.",
+  "survey.rses.items.9": "All in all, I am inclined to feel that I am a failure.",
+  "survey.rses.items.10": "I take a positive attitude toward myself.",
+  "survey.rses.options.3": "Strongly agree",
+  "survey.rses.options.2": "Agree",
+  "survey.rses.options.1": "Disagree",
+  "survey.rses.options.0": "Strongly disagree"
+}

@@ -1,0 +1,17 @@
+{
+  "survey.swls.title": "Satisfaction With Life",
+  "survey.swls.description": "Five statements about your life as a whole.",
+  "survey.swls.introduction": "Below are five statements that you may agree or disagree with. Indicate your agreement with each item by choosing an answer. Please be open and honest in your responding.",
+  "survey.swls.items.1": "In most ways my life is close to my ideal.",
+  "survey.swls.items.2": "The conditions of my life are excellent.",
+  "survey.swls.items.3": "I am satisfied with my life.",
+  "survey.swls.items.4": "So far I have gotten the important things I want in life.",
+  "survey.swls.items.5": "If I could live my life over, I would change almost nothing.",
+  "survey.swls.options.1": "Strongly disagree",
+  "survey.swls.options.2": "Disagree",
+  "survey.swls.options.3": "Slightly disagree",
+  "survey.swls.options.4": "Neither agree nor disagree",
+  "survey.swls.options.5": "Slightly agree",
+  "survey.swls.options.6": "Agree",
+  "survey.swls.options.7": "Strongly agree"
+}

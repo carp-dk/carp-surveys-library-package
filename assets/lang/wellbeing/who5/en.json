@@ -1,0 +1,16 @@
+{
+  "survey.who5.title": "WHO-5 Well-Being Index",
+  "survey.who5.description": "Five statements about how you have been feeling over the last two weeks.",
+  "survey.who5.introduction": "Please indicate for each of the five statements which is closest to how you have been feeling over the last two weeks.",
+  "survey.who5.items.1": "I have felt cheerful and in good spirits",
+  "survey.who5.items.2": "I have felt calm and relaxed",
+  "survey.who5.items.3": "I have felt active and vigorous",
+  "survey.who5.items.4": "I woke up feeling fresh and rested",
+  "survey.who5.items.5": "My daily life has been filled with things that interest me",
+  "survey.who5.options.5": "All of the time",
+  "survey.who5.options.4": "Most of the time",
+  "survey.who5.options.3": "More than half of the time",
+  "survey.who5.options.2": "Less than half of the time",
+  "survey.who5.options.1": "Some of the time",
+  "survey.who5.options.0": "At no time"
+}

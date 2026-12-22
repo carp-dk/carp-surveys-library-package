@@ -1,0 +1,23 @@
+{
+  "survey.phq9.title": "Gesundheitsfragebogen für Patienten (PHQ-9)",
+  "survey.phq9.description": "Zehn Fragen dazu, wie es Ihnen in den letzten 2 Wochen ging.",
+  "survey.phq9.introduction": "Wie oft fühlten Sie sich im Verlauf der letzten 2 Wochen durch die folgenden Beschwerden beeinträchtigt?",
+  "survey.phq9.items.1": "Wenig Interesse oder Freude an Ihren Tätigkeiten",
+  "survey.phq9.items.2": "Niedergeschlagenheit, Schwermut oder Hoffnungslosigkeit",
+  "survey.phq9.items.3": "Schwierigkeiten, ein- oder durchzuschlafen, oder vermehrter Schlaf",
+  "survey.phq9.items.4": "Müdigkeit oder Gefühl, keine Energie zu haben",
+  "survey.phq9.items.5": "Verminderter Appetit oder übermäßiges Bedürfnis zu essen",
+  "survey.phq9.items.6": "Schlechte Meinung von sich selbst; Gefühl, ein Versager zu sein oder die Familie enttäuscht zu haben",
+  "survey.phq9.items.7": "Schwierigkeiten, sich auf etwas zu konzentrieren, z. B. beim Zeitungslesen oder Fernsehen",
+  "survey.phq9.items.8": "Waren Ihre Bewegungen oder Ihre Sprache so verlangsamt, dass es auch anderen auffallen würde? Oder waren Sie im Gegenteil „zappelig“ oder ruhelos und hatten dadurch einen stärkeren Bewegungsdrang als sonst?",
+  "survey.phq9.items.9": "Gedanken, dass Sie lieber tot wären oder sich Leid zufügen möchten",
+  "survey.phq9.items.difficulty": "Wenn eines oder mehrere der bisher in diesem Fragebogen beschriebenen Probleme bei Ihnen vorliegen, geben Sie bitte an, wie sehr diese Probleme es Ihnen erschwert haben, Ihre Arbeit zu tun, Ihren Haushalt zu regeln oder mit anderen Menschen zurecht zu kommen:",
+  "survey.phq9.options.0": "Überhaupt nicht",
+  "survey.phq9.options.1": "An einzelnen Tagen",
+  "survey.phq9.options.2": "An mehr als der Hälfte der Tage",
+  "survey.phq9.options.3": "Beinahe jeden Tag",
+  "survey.phq9.difficulty_options.0": "Überhaupt nicht erschwert",
+  "survey.phq9.difficulty_options.1": "Etwas erschwert",
+  "survey.phq9.difficulty_options.2": "Stark erschwert",
+  "survey.phq9.difficulty_options.3": "Extrem erschwert"
+}

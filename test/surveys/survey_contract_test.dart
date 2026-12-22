@@ -83,15 +83,14 @@ void main() {
         expect(jsonEncode(task.toJson()), json);
       });
 
-      test('uses every text in its translation file, and no others', () {
-        final own = '${Survey.translationNamespace}.${survey.id}.';
+      test('uses all of its texts in the translation file, and no others', () {
+        final own = survey.textKey('');
         final used = {
           survey.title,
           survey.description,
           ...keysUsedIn(survey.createTask().toJson()),
         }.where((key) => key.startsWith(own));
-        final available = textsIn(survey.id, 'en').keys.map((k) => '$own$k');
-        expect(used.toSet(), available.toSet());
+        expect(used.toSet(), textsOf(survey.id, 'en').keys.toSet());
       });
 
       test('has no scores without answers', () {

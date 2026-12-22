@@ -1,0 +1,6 @@
+{
+  "survey.daily_stress.title": "Stressfragebogen",
+  "survey.daily_stress.description": "Bitte teilen Sie uns mit, wie hoch Ihr Stressniveau ist.",
+  "survey.daily_stress.introduction": "Eine Frage dazu, wie gestresst Sie sich heute fühlen.",
+  "survey.daily_stress.items.level": "Wie würden Sie Ihr heutiges Stressniveau auf einer Skala von 0 bis 10 bewerten, wobei 0 für keinen Stress und 10 für das höchste Stressniveau steht, das Sie jemals empfunden haben?"
+}

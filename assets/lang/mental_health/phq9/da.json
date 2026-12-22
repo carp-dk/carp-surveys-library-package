@@ -1,0 +1,23 @@
+{
+  "survey.phq9.title": "Spørgeskema om helbred (PHQ-9)",
+  "survey.phq9.description": "Ti spørgsmål om, hvordan du har haft det de seneste 2 uger.",
+  "survey.phq9.introduction": "Inden for de seneste 2 uger, hvor ofte har du været generet af følgende problemer?",
+  "survey.phq9.items.1": "Lille interesse i eller glæde ved at gøre ting",
+  "survey.phq9.items.2": "Følt dig nedtrykt, håbløs eller været deprimeret",
+  "survey.phq9.items.3": "Problemer med at falde i søvn eller sove, eller med at sove for meget",
+  "survey.phq9.items.4": "Følt dig træt eller har kun haft lidt energi",
+  "survey.phq9.items.5": "Ringe appetit eller spist for meget",
+  "survey.phq9.items.6": "Haft det dårligt med dig selv – eller følt, at du er en fiasko eller har skuffet dig selv eller din familie",
+  "survey.phq9.items.7": "Problemer med at koncentrere dig om ting, såsom at læse avisen eller se TV",
+  "survey.phq9.items.8": "Har bevæget dig eller talt så langsomt, at andre kunne have bemærket det? Eller det modsatte – været så rastløs eller hvileløs, at du har bevæget dig mere omkring end sædvanligt",
+  "survey.phq9.items.9": "Tanker om, at det ville være bedre, hvis du var død eller om at gøre skade på dig selv på en eller anden måde",
+  "survey.phq9.items.difficulty": "Hvis du har afkrydset mindst ét af de ovenstående problemer, hvor besværligt har disse problemer gjort det for dig at arbejde, klare tingene i hjemmet eller komme overens med andre?",
+  "survey.phq9.options.0": "Slet ikke",
+  "survey.phq9.options.1": "Flere dage",
+  "survey.phq9.options.2": "Mere end halvdelen af dagene",
+  "survey.phq9.options.3": "Næsten hver dag",
+  "survey.phq9.difficulty_options.0": "Slet ikke besværligt",
+  "survey.phq9.difficulty_options.1": "Lidt besværligt",
+  "survey.phq9.difficulty_options.2": "Meget besværligt",
+  "survey.phq9.difficulty_options.3": "Ekstremt besværligt"
+}

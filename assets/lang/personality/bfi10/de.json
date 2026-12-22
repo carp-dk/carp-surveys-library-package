@@ -1,0 +1,20 @@
+{
+  "survey.bfi10.title": "Persönlichkeitsfragebogen",
+  "survey.bfi10.description": "Zehn Aussagen zu Ihrer Persönlichkeit.",
+  "survey.bfi10.introduction": "Wie gut beschreiben die folgenden Aussagen Ihre Persönlichkeit?",
+  "survey.bfi10.items.1": "Ich sehe mich als jemanden, der zurückhaltend ist.",
+  "survey.bfi10.items.2": "Ich sehe mich als jemanden, der anderen im Allgemeinen vertraut.",
+  "survey.bfi10.items.3": "Ich sehe mich als jemanden, der dazu neigt, faul zu sein.",
+  "survey.bfi10.items.4": "Ich sehe mich als jemanden, der entspannt ist und gut mit Stress umgeht.",
+  "survey.bfi10.items.5": "Ich sehe mich als jemanden, der wenige künstlerische Interessen hat.",
+  "survey.bfi10.items.6": "Ich sehe mich als jemanden, der aufgeschlossen und gesellig ist.",
+  "survey.bfi10.items.7": "Ich sehe mich als jemanden, der dazu neigt, andere zu kritisieren.",
+  "survey.bfi10.items.8": "Ich sehe mich als jemanden, der gründlich arbeitet.",
+  "survey.bfi10.items.9": "Ich sehe mich als jemanden, der leicht nervös wird.",
+  "survey.bfi10.items.10": "Ich sehe mich als jemanden, der eine lebhafte Fantasie hat.",
+  "survey.bfi10.options.1": "Stimme überhaupt nicht zu",
+  "survey.bfi10.options.2": "Stimme nicht zu",
+  "survey.bfi10.options.3": "Neutral",
+  "survey.bfi10.options.4": "Stimme zu",
+  "survey.bfi10.options.5": "Stimme voll und ganz zu"
+}

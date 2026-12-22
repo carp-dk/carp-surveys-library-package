@@ -1,0 +1,6 @@
+{
+  "survey.daily_stress.title": "Stressspørgeskema",
+  "survey.daily_stress.description": "Fortæl os venligst om dit stressniveau.",
+  "survey.daily_stress.introduction": "Ét spørgsmål om, hvor stresset du føler dig i dag.",
+  "survey.daily_stress.items.level": "På en skala fra 0 til 10, hvor 0 betyder ingen stress, og 10 betyder det højeste stressniveau, du nogensinde har følt, hvordan vil du vurdere dit stressniveau i dag?"
+}

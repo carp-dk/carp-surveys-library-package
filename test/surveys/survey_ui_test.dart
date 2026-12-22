@@ -3,12 +3,18 @@
 // ignore_for_file: deprecated_member_use
 
 import 'package:carp_surveys_library_package/carp_surveys_library_package.dart';
+import 'package:carp_themes_package/carp_themes_package.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:research_package/research_package.dart';
 
+import '../support/app_survey.dart';
+
 /// Fills in surveys in the real user interface of Research Package.
+///
+/// Checks the texts of pages instead of their titles, which older versions of
+/// Research Package do not show.
 void main() {
   setUpAll(ResearchPackage.ensureInitialized);
 
@@ -18,23 +24,32 @@ void main() {
     Survey survey, {
     String language = 'en',
   }) async {
-    tester.view.physicalSize = const Size(390, 844);
+    // Wider than a phone, as the letters of the test font are, too.
+    tester.view.physicalSize = const Size(600, 844);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
 
     final results = <RPTaskResult>[];
+    final bundle = AppBundle();
+    final texts = RPLocalizationsDelegate(
+      loaders: [
+        SurveyLocalizationLoader(surveys: [survey], bundle: bundle),
+      ],
+    );
     await tester.runAsync(() async {
       await tester.pumpWidget(
-        MaterialApp(
-          locale: Locale(language),
-          supportedLocales: const [Locale('en'), Locale('da')],
-          localizationsDelegates: [
-            RPLocalizationsDelegate(
-              loaders: [const SurveyLocalizationLoader()],
-            ),
-            ...GlobalMaterialLocalizations.delegates,
-          ],
-          home: RPUITask(task: survey.createTask(), onSubmit: results.add),
+        DefaultAssetBundle(
+          bundle: bundle,
+          child: MaterialApp(
+            theme: carpTheme,
+            locale: Locale(language),
+            supportedLocales: const [Locale('en'), Locale('da')],
+            localizationsDelegates: [
+              texts,
+              ...GlobalMaterialLocalizations.delegates,
+            ],
+            home: RPUITask(task: survey.createTask(), onSubmit: results.add),
+          ),
         ),
       );
       await Future<void>.delayed(const Duration(milliseconds: 200));
@@ -52,7 +67,7 @@ void main() {
 
   testWidgets('WHO-5 can be filled in and scored', (tester) async {
     final results = await show(tester, CarpSurveys.who5);
-    expect(find.text('WHO-5 Well-Being Index'), findsWidgets);
+    expect(find.textContaining('each of the five statements'), findsOne);
     await tap(tester, 'NEXT');
     for (var item = 1; item <= 5; item++) {
       await tap(tester, 'Most of the time');
@@ -65,7 +80,7 @@ void main() {
 
   testWidgets('texts are in the language of the app', (tester) async {
     await show(tester, CarpSurveys.who5, language: 'da');
-    expect(find.text('WHO-5 Trivselsindeks'), findsWidgets);
+    expect(find.textContaining('hvert af de 5 udsagn'), findsOne);
   });
 
   testWidgets('a non-drinker skips to question 9 of AUDIT', (tester) async {
@@ -88,11 +103,11 @@ void main() {
     final results = await show(tester, CarpSurveys.ipaqSf);
     await tap(tester, 'NEXT');
     for (final (activity, answer) in [
-      ('Vigorous activities', 'No days'),
-      ('Moderate activities', 'No days'),
-      ('Walking', '5 days'),
+      ('all the vigorous activities', 'No days'),
+      ('all the moderate activities', 'No days'),
+      ('time you spent walking', '5 days'),
     ]) {
-      expect(find.text(activity), findsOneWidget);
+      expect(find.textContaining(activity), findsOneWidget);
       await tap(tester, 'NEXT');
       await tap(tester, answer);
       await tap(tester, 'NEXT');
@@ -130,5 +145,26 @@ void main() {
       surveyId: CarpSurveys.dailyStress.id,
     );
     expect(answers['level'], 0);
+  });
+
+  testWidgets('images are shown, and can be chosen as an answer', (
+    tester,
+  ) async {
+    const survey = AppSurvey();
+    final results = await show(tester, survey);
+    final good = find.image(AssetImage(survey.mediaFile('good.png')));
+    await tap(tester, 'NEXT');
+    expect(good, findsOneWidget);
+    await tap(tester, 'NEXT');
+    await tester.tap(good);
+    await tester.pumpAndSettle();
+    expect(find.text('Good'), findsOneWidget);
+    await tap(tester, 'NEXT');
+    await tap(tester, 'DONE');
+    final answers = SurveyAnswers.fromResult(
+      results.single,
+      surveyId: survey.id,
+    );
+    expect(answers['mood'], 2);
   });
 }

@@ -1,0 +1,19 @@
+{
+  "survey.daily_symptoms.title": "Symptomer",
+  "survey.daily_symptoms.description": "Et kort spørgeskema med ét spørgsmål om dine symptomer i dag.",
+  "survey.daily_symptoms.introduction": "Ét spørgsmål om, hvordan du har det fysisk i dag. Du kan vælge flere svar.",
+  "survey.daily_symptoms.items.symptoms": "Har du nogen af følgende symptomer i dag?",
+  "survey.daily_symptoms.options.1": "Ingen",
+  "survey.daily_symptoms.options.2": "Feber (varmere end normalt)",
+  "survey.daily_symptoms.options.3": "Tør hoste",
+  "survey.daily_symptoms.options.4": "Hoste med slim",
+  "survey.daily_symptoms.options.5": "Ondt i halsen, løbende eller stoppet næse",
+  "survey.daily_symptoms.options.6": "Tab af smags- og lugtesans",
+  "survey.daily_symptoms.options.7": "Vejrtrækningsbesvær eller åndenød",
+  "survey.daily_symptoms.options.8": "Trykken for brystet",
+  "survey.daily_symptoms.options.9": "Svimmelhed eller forvirring",
+  "survey.daily_symptoms.options.10": "Hovedpine",
+  "survey.daily_symptoms.options.11": "Muskelsmerter",
+  "survey.daily_symptoms.options.12": "Kulderystelser",
+  "survey.daily_symptoms.options.13": "Ønsker ikke at svare"
+}

@@ -1,0 +1,5 @@
+{
+  "survey.common.completion.title": "Terminado",
+  "survey.common.completion.text": "¡Gracias por completar la encuesta!",
+  "survey.common.slider_hint": "Mueva el control deslizante para responder. Para elegir el número más bajo, muévalo y vuelva a deslizarlo al principio."
+}

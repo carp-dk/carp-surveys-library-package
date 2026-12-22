@@ -1,0 +1,15 @@
+{
+  "survey.daily_sleep.title": "Schlaffragebogen",
+  "survey.daily_sleep.description": "Bitte teilen Sie uns mit, wie Sie letzte Nacht geschlafen haben.",
+  "survey.daily_sleep.introduction": "Zwei kurze Fragen dazu, wie Sie letzte Nacht geschlafen haben.",
+  "survey.daily_sleep.items.quality": "Wie gut haben Sie letzte Nacht geschlafen?",
+  "survey.daily_sleep.items.duration": "Wie viele Stunden haben Sie letzte Nacht geschlafen?",
+  "survey.daily_sleep.quality_options.0": "Sehr schlecht",
+  "survey.daily_sleep.quality_options.1": "Schlecht",
+  "survey.daily_sleep.quality_options.2": "Neutral",
+  "survey.daily_sleep.quality_options.3": "Gut",
+  "survey.daily_sleep.quality_options.4": "Ausgezeichnet",
+  "survey.daily_sleep.duration_options.3": "Weniger als 6 Stunden",
+  "survey.daily_sleep.duration_options.2": "6-8 Stunden",
+  "survey.daily_sleep.duration_options.1": "Mehr als 8 Stunden"
+}

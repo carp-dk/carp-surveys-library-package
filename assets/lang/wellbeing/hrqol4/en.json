@@ -1,0 +1,15 @@
+{
+  "survey.hrqol4.title": "Healthy Days",
+  "survey.hrqol4.description": "Four questions about your health during the past 30 days.",
+  "survey.hrqol4.introduction": "The following questions ask about your health in general, and about your physical and mental health during the past 30 days.",
+  "survey.hrqol4.items.general_health": "Would you say that in general your health is",
+  "survey.hrqol4.items.physical_days": "Now thinking about your physical health, which includes physical illness and injury, for how many days during the past 30 days was your physical health not good?",
+  "survey.hrqol4.items.mental_days": "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good?",
+  "survey.hrqol4.items.limited_days": "During the past 30 days, for about how many days did poor physical or mental health keep you from doing your usual activities, such as self-care, work, or recreation?",
+  "survey.hrqol4.options.1": "Excellent",
+  "survey.hrqol4.options.2": "Very good",
+  "survey.hrqol4.options.3": "Good",
+  "survey.hrqol4.options.4": "Fair",
+  "survey.hrqol4.options.5": "Poor",
+  "survey.hrqol4.units.days": "days"
+}

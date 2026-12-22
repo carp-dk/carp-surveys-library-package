@@ -18,10 +18,10 @@ class CatalogPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const catalog = CarpSurveys.catalog;
+    final texts = RPLocalizations.of(context);
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Surveys'),
+        title: Text(texts?.translate('app.title') ?? 'Surveys'),
         actions: [
           DropdownButton<String>(
             value: language,
@@ -63,9 +63,7 @@ class _SurveyTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final texts = RPLocalizations.of(context);
-    final translated = CarpSurveys.catalog
-        .availableIn(language)
-        .contains(survey);
+    final translated = catalog.availableIn(language).contains(survey);
     return ListTile(
       title: Text(texts?.translate(survey.title) ?? survey.title),
       subtitle: Text(

@@ -1,0 +1,16 @@
+{
+  "survey.gad7.title": "Anxiety Questionnaire (GAD-7)",
+  "survey.gad7.description": "Seven questions about how you have been feeling over the last 2 weeks.",
+  "survey.gad7.introduction": "Over the last 2 weeks, how often have you been bothered by the following problems?",
+  "survey.gad7.items.1": "Feeling nervous, anxious or on edge",
+  "survey.gad7.items.2": "Not being able to stop or control worrying",
+  "survey.gad7.items.3": "Worrying too much about different things",
+  "survey.gad7.items.4": "Trouble relaxing",
+  "survey.gad7.items.5": "Being so restless that it is hard to sit still",
+  "survey.gad7.items.6": "Becoming easily annoyed or irritable",
+  "survey.gad7.items.7": "Feeling afraid as if something awful might happen",
+  "survey.gad7.options.0": "Not at all",
+  "survey.gad7.options.1": "Several days",
+  "survey.gad7.options.2": "More than half the days",
+  "survey.gad7.options.3": "Nearly every day"
+}

@@ -1,0 +1,20 @@
+{
+  "survey.bfi10.title": "Encuesta de personalidad",
+  "survey.bfi10.description": "Diez afirmaciones sobre tu personalidad.",
+  "survey.bfi10.introduction": "¿En qué medida describen las siguientes afirmaciones tu personalidad?",
+  "survey.bfi10.items.1": "Me considero una persona reservada.",
+  "survey.bfi10.items.2": "Me considero una persona que generalmente confía en los demás.",
+  "survey.bfi10.items.3": "Me considero una persona que tiende a ser perezosa.",
+  "survey.bfi10.items.4": "Me considero una persona relajada que gestiona bien el estrés.",
+  "survey.bfi10.items.5": "Me considero una persona con pocos intereses artísticos.",
+  "survey.bfi10.items.6": "Me considero una persona extrovertida y sociable.",
+  "survey.bfi10.items.7": "Me considero una persona que tiende a criticar a los demás.",
+  "survey.bfi10.items.8": "Me considero una persona que hace un trabajo minucioso.",
+  "survey.bfi10.items.9": "Me considero una persona que se pone nerviosa con facilidad.",
+  "survey.bfi10.items.10": "Me considero una persona con una imaginación activa.",
+  "survey.bfi10.options.1": "Totalmente en desacuerdo",
+  "survey.bfi10.options.2": "En desacuerdo",
+  "survey.bfi10.options.3": "Neutral",
+  "survey.bfi10.options.4": "De acuerdo",
+  "survey.bfi10.options.5": "Totalmente de acuerdo"
+}

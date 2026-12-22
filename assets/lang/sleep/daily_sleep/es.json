@@ -1,0 +1,15 @@
+{
+  "survey.daily_sleep.title": "Encuesta sobre el sueño",
+  "survey.daily_sleep.description": "Cuéntanos cómo dormiste anoche.",
+  "survey.daily_sleep.introduction": "Dos preguntas cortas sobre cómo dormiste anoche.",
+  "survey.daily_sleep.items.quality": "¿Qué tal dormiste anoche?",
+  "survey.daily_sleep.items.duration": "¿Cuántas horas dormiste anoche?",
+  "survey.daily_sleep.quality_options.0": "Muy mal",
+  "survey.daily_sleep.quality_options.1": "Mal",
+  "survey.daily_sleep.quality_options.2": "Regular",
+  "survey.daily_sleep.quality_options.3": "Bien",
+  "survey.daily_sleep.quality_options.4": "Increíble",
+  "survey.daily_sleep.duration_options.3": "Menos de 6 horas",
+  "survey.daily_sleep.duration_options.2": "6-8 horas",
+  "survey.daily_sleep.duration_options.1": "Más de 8 horas"
+}
