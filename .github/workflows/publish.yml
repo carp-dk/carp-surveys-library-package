@@ -90,15 +90,15 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
+      - name: Set up Dart
+        uses: dart-lang/setup-dart@v1
+
       - name: Create the release
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.ref_name }}
         run: |
           version="${TAG#v}"
-          awk -v version="$version" '
-            /^## / { if (found) exit; found = ($2 == version); next }
-            found
-          ' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+          dart tool/release_notes.dart "$version" > "$RUNNER_TEMP/notes.md"
           printf '\nhttps://pub.dev/packages/carp_surveys_library_package/versions/%s\n' "$version" >> "$RUNNER_TEMP/notes.md"
           gh release create "$TAG" --verify-tag --title "$TAG" --notes-file "$RUNNER_TEMP/notes.md"

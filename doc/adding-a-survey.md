@@ -96,7 +96,8 @@ Good to know:
 
 - Export it in `lib/src/surveys/surveys.dart`.
 - Add it to `CarpSurveys`, as a constant and in `all`.
-- Add it to the table in the [README](../README.md) and to `CHANGELOG.md`.
+- Add it to the table in the [README](../README.md) and to
+  [the changelog](releasing.md#the-changelog).
 
 ## 6. Test it
 

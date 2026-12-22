@@ -45,7 +45,8 @@ jobs:
       - name: Analyze
         run: flutter analyze lib test tool
 
-      # Includes the checks on translations and on the generated documentation.
+      # Includes the checks on translations, on the generated documentation and
+      # on CHANGELOG.md, which has the text of the GitHub release.
       - name: Run tests
         run: flutter test
 

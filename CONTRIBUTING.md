@@ -80,7 +80,7 @@ flutter test --update-goldens test/doc
 ## Pull requests
 
 1. Create a branch from `main`, such as `feat/phq15` or `fix/who5-danish`.
-2. Make the change and add a line to `CHANGELOG.md`.
+2. Make the change and describe it in [the changelog](doc/releasing.md#the-changelog).
 3. Open a pull request and fill in the checklist.
 
 ## Releases
@@ -91,7 +91,8 @@ automatically:
 1. **CI** checks the commit on `main`, including that the version has a section in
    `CHANGELOG.md`.
 2. **Release** tags the commit with `v<version>` and starts the next step.
-3. **Publish** publishes the package on pub.dev and creates a GitHub release.
+3. **Publish** publishes the package on pub.dev and creates a GitHub release with the
+   text from `CHANGELOG.md`.
 
 [Releasing](doc/releasing.md) has the steps for a new version, what to do if one fails, and
 the one-time setup on pub.dev and GitHub.

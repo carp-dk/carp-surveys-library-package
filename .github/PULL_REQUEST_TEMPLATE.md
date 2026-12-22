@@ -5,7 +5,7 @@
 ## Checklist
 
 - [ ] `dart format .`, `flutter analyze` and `flutter test` pass
-- [ ] `CHANGELOG.md` describes the change
+- [ ] `CHANGELOG.md` describes the change for users, under `Unreleased`
 - [ ] No participant data or licensed questionnaires are included
 
 **For a new survey** (see `doc/adding-a-survey.md`)

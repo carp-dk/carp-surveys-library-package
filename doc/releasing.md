@@ -6,8 +6,16 @@ as pub.dev trusts the workflows of this repository.
 ## A new version
 
 1. Change `version` in `pubspec.yaml`, following [semantic versioning](https://semver.org).
-2. Add a `## <version>` section to `CHANGELOG.md`. It becomes the text of the GitHub release.
-3. Merge the pull request into `main`.
+2. In `CHANGELOG.md`, add `## [<version>] - <date>` below `## [Unreleased]`, so that the changes
+   are in the new version. The date is like `2026-12-31`.
+3. Update the links at the end of `CHANGELOG.md`:
+
+   ```text
+   [Unreleased]: https://github.com/carp-dk/carp-surveys-library-package/compare/v0.2.0...HEAD
+   [0.2.0]: https://github.com/carp-dk/carp-surveys-library-package/compare/v0.1.0...v0.2.0
+   ```
+
+4. Merge the pull request into `main`.
 
 The rest is automatic:
 
@@ -18,6 +26,32 @@ The rest is automatic:
 | [Publish](../.github/workflows/publish.yml) | Publishes to pub.dev, then creates the GitHub release |
 
 Commits which are pushed to `main` without a pull request are not released.
+
+## The changelog
+
+[`CHANGELOG.md`](../CHANGELOG.md) has the format of [Keep a
+Changelog](https://keepachangelog.com/en/1.1.0/). The section of a version is also the text of its
+GitHub release. Every pull request adds its changes under `## [Unreleased]`, below one of these:
+
+| Heading | For |
+| --- | --- |
+| `### Added` | New surveys, languages and features |
+| `### Changed` | Changes to what was already there |
+| `### Deprecated` | What will be removed soon |
+| `### Removed` | What is gone |
+| `### Fixed` | Mistakes which were corrected, also in texts and scores |
+| `### Security` | Vulnerabilities |
+
+It is for people who run studies and build apps, not a list of commits:
+
+- Say what it means for them: "GAD-7 is available in German", not "Add de.json".
+- Start with **Breaking:** if they have to do something, and say what.
+- Say which survey and language is affected if a text or score changes. Studies need to know this to
+  compare their data.
+- Leave out what they do not notice, such as changes to tests.
+- Write every entry on one line, as GitHub shows line breaks in the text of a release.
+
+A test checks the format, and that the version in `pubspec.yaml` has a section.
 
 ## If it fails
 
