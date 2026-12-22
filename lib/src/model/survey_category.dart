@@ -2,7 +2,9 @@
 ///
 /// Every survey has exactly one *home* category, which is also the folder its
 /// code is in, and any number of *shared* categories it is relevant to as
-/// well. See `doc/categories.md` for how to choose them.
+/// well. How to choose them is described in the [documentation][docs].
+///
+/// [docs]: https://docs.carp.dk/docs/flutter-plugins/surveys-library/contributing/choosing-categories
 enum SurveyCategory {
   /// Well-being, life satisfaction and health-related quality of life.
   wellbeing('wellbeing', 'Well-being and quality of life'),

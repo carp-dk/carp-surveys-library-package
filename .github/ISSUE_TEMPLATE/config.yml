@@ -1,7 +1,7 @@
 blank_issues_enabled: true
 contact_links:
   - name: Documentation
-    url: https://github.com/carp-dk/carp-surveys-library-package/tree/main/doc
+    url: https://docs.carp.dk/docs/flutter-plugins/surveys-library
     about: How to use the surveys, and how to add surveys and translations.
   - name: Problems with how surveys are shown
     url: https://github.com/carp-dk/research.package/issues
