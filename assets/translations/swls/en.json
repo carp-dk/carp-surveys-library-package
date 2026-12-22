@@ -1,0 +1,21 @@
+{
+  "title": "Satisfaction With Life",
+  "description": "Five statements about your life as a whole.",
+  "introduction": "Below are five statements that you may agree or disagree with. Indicate your agreement with each item by choosing an answer. Please be open and honest in your responding.",
+  "items": {
+    "1": "In most ways my life is close to my ideal.",
+    "2": "The conditions of my life are excellent.",
+    "3": "I am satisfied with my life.",
+    "4": "So far I have gotten the important things I want in life.",
+    "5": "If I could live my life over, I would change almost nothing."
+  },
+  "options": {
+    "1": "Strongly disagree",
+    "2": "Disagree",
+    "3": "Slightly disagree",
+    "4": "Neither agree nor disagree",
+    "5": "Slightly agree",
+    "6": "Agree",
+    "7": "Strongly agree"
+  }
+}

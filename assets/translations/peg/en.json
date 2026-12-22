@@ -1,0 +1,36 @@
+{
+  "title": "Pain (PEG)",
+  "description": "Three questions about pain in the past week.",
+  "introduction": "The following questions ask about your pain in the past week, and how it has interfered with your life.",
+  "items": {
+    "1": "What number best describes your pain on average in the past week?",
+    "2": "What number best describes how, during the past week, pain has interfered with your enjoyment of life?",
+    "3": "What number best describes how, during the past week, pain has interfered with your general activity?"
+  },
+  "pain_options": {
+    "0": "0 - No pain",
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5",
+    "6": "6",
+    "7": "7",
+    "8": "8",
+    "9": "9",
+    "10": "10 - Pain as bad as you can imagine"
+  },
+  "interference_options": {
+    "0": "0 - Does not interfere",
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5",
+    "6": "6",
+    "7": "7",
+    "8": "8",
+    "9": "9",
+    "10": "10 - Completely interferes"
+  }
+}

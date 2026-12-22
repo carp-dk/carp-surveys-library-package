@@ -1,0 +1,20 @@
+{
+  "title": "Índice de Bienestar OMS-5",
+  "description": "Cinco afirmaciones sobre cómo se ha sentido durante las últimas dos semanas.",
+  "introduction": "Por favor, indique para cada una de las cinco afirmaciones cuál define mejor cómo se ha sentido usted durante las últimas dos semanas.",
+  "items": {
+    "1": "Durante las últimas dos semanas: Me he sentido alegre y de buen humor",
+    "2": "Durante las últimas dos semanas: Me he sentido tranquilo y relajado",
+    "3": "Durante las últimas dos semanas: Me he sentido activo y enérgico",
+    "4": "Durante las últimas dos semanas: Me he despertado fresco y descansado",
+    "5": "Durante las últimas dos semanas: Mi vida cotidiana ha estado llena de cosas que me interesan"
+  },
+  "options": {
+    "5": "Todo el tiempo",
+    "4": "La mayor parte del tiempo",
+    "3": "Más de la mitad del tiempo",
+    "2": "Menos de la mitad del tiempo",
+    "1": "De vez en cuando",
+    "0": "Nunca"
+  }
+}

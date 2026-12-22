@@ -1,0 +1,21 @@
+{
+  "title": "Sleep Survey",
+  "description": "Please tell us how your sleep was last night.",
+  "introduction": "Two short questions about how you slept last night.",
+  "items": {
+    "quality": "How well did you sleep last night?",
+    "duration": "How many hours did you sleep last night?"
+  },
+  "quality_options": {
+    "0": "Very bad",
+    "1": "Bad",
+    "2": "Neutral",
+    "3": "Good",
+    "4": "Amazing"
+  },
+  "duration_options": {
+    "3": "Less than 6 hours",
+    "2": "6-8 hours",
+    "1": "More than 8 hours"
+  }
+}

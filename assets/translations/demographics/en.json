@@ -1,0 +1,37 @@
+{
+  "title": "Demographics",
+  "description": "A short 3-item survey on your background.",
+  "introduction": "Three short questions about you and your background.",
+  "items": {
+    "sex": "Which is your biological sex?",
+    "age_group": "How old are you?",
+    "smoking": "Do you, or have you, ever smoked (including e-cigarettes)?"
+  },
+  "sex_options": {
+    "1": "Female",
+    "2": "Male",
+    "3": "Other",
+    "4": "Prefer not to say"
+  },
+  "age_group_options": {
+    "1": "Under 20",
+    "2": "20-29",
+    "3": "30-39",
+    "4": "40-49",
+    "5": "50-59",
+    "6": "60-69",
+    "7": "70-79",
+    "8": "80-89",
+    "9": "90 and above",
+    "10": "Prefer not to say"
+  },
+  "smoking_options": {
+    "1": "Never smoked",
+    "2": "Ex-smoker",
+    "3": "Current smoker (less than once a day)",
+    "4": "Current smoker (1-10 cigarettes per day)",
+    "5": "Current smoker (11-20 cigarettes per day)",
+    "6": "Current smoker (21+ cigarettes per day)",
+    "7": "Prefer not to say"
+  }
+}

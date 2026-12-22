@@ -1,0 +1,23 @@
+{
+  "title": "Symptomer",
+  "description": "Et kort spørgeskema med ét spørgsmål om dine symptomer i dag.",
+  "introduction": "Ét spørgsmål om, hvordan du har det fysisk i dag. Du kan vælge flere svar.",
+  "items": {
+    "symptoms": "Har du nogen af følgende symptomer i dag?"
+  },
+  "options": {
+    "1": "Ingen",
+    "2": "Feber (varmere end normalt)",
+    "3": "Tør hoste",
+    "4": "Hoste med slim",
+    "5": "Ondt i halsen, løbende eller stoppet næse",
+    "6": "Tab af smags- og lugtesans",
+    "7": "Vejrtrækningsbesvær eller åndenød",
+    "8": "Trykken for brystet",
+    "9": "Svimmelhed eller forvirring",
+    "10": "Hovedpine",
+    "11": "Muskelsmerter",
+    "12": "Kulderystelser",
+    "13": "Ønsker ikke at svare"
+  }
+}

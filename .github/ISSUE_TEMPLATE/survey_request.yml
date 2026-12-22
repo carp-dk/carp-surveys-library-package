@@ -1,0 +1,39 @@
+name: Suggest a survey
+description: Ask for a survey to be added to the library.
+labels: [new survey]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name of the survey
+      placeholder: Patient Health Questionnaire-15 (PHQ-15)
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Reference
+      description: The original publication, with a DOI if it has one.
+    validations:
+      required: true
+  - type: textarea
+    id: license
+    attributes:
+      label: Terms of use
+      description: >-
+        A link to a page which says the survey can be copied and shared in an
+        app. Surveys which need permission or a licence cannot be added.
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Who would use it?
+      description: The studies which need it, and in which languages.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I can open a pull request.
+        - label: I can check the wording or the scoring.

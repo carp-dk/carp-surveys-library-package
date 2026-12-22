@@ -1,0 +1,20 @@
+{
+  "title": "WHO-5 Trivselsindeks",
+  "description": "Fem udsagn om, hvordan du har haft det de seneste to uger.",
+  "introduction": "Vælg venligst ved hvert af de 5 udsagn det svar, der kommer tættest på, hvordan du har følt dig i de seneste to uger.",
+  "items": {
+    "1": "I de sidste 2 uger har jeg været glad og i godt humør",
+    "2": "I de sidste 2 uger har jeg følt mig rolig og afslappet",
+    "3": "I de sidste 2 uger har jeg følt mig aktiv og energisk",
+    "4": "I de sidste 2 uger er jeg vågnet frisk og udhvilet",
+    "5": "I de sidste 2 uger har min dagligdag været fyldt med ting der interesserer mig"
+  },
+  "options": {
+    "5": "Hele tiden",
+    "4": "Det meste af tiden",
+    "3": "Lidt mere end halvdelen af tiden",
+    "2": "Lidt mindre end halvdelen af tiden",
+    "1": "Lidt af tiden",
+    "0": "På intet tidspunkt"
+  }
+}

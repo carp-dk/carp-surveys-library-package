@@ -1,0 +1,20 @@
+{
+  "title": "Kessler Scale (K6)",
+  "description": "Six questions about how you have been feeling during the past 30 days.",
+  "introduction": "The following questions ask about how you have been feeling during the past 30 days.",
+  "items": {
+    "1": "During the past 30 days, about how often did you feel nervous?",
+    "2": "During the past 30 days, about how often did you feel hopeless?",
+    "3": "During the past 30 days, about how often did you feel restless or fidgety?",
+    "4": "During the past 30 days, about how often did you feel so depressed that nothing could cheer you up?",
+    "5": "During the past 30 days, about how often did you feel that everything was an effort?",
+    "6": "During the past 30 days, about how often did you feel worthless?"
+  },
+  "options": {
+    "4": "All of the time",
+    "3": "Most of the time",
+    "2": "Some of the time",
+    "1": "A little of the time",
+    "0": "None of the time"
+  }
+}

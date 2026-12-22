@@ -1,0 +1,29 @@
+{
+  "title": "Gesundheitsfragebogen für Patienten (PHQ-9)",
+  "description": "Zehn Fragen dazu, wie es Ihnen in den letzten 2 Wochen ging.",
+  "introduction": "Wie oft fühlten Sie sich im Verlauf der letzten 2 Wochen durch die folgenden Beschwerden beeinträchtigt?",
+  "items": {
+    "1": "Wenig Interesse oder Freude an Ihren Tätigkeiten",
+    "2": "Niedergeschlagenheit, Schwermut oder Hoffnungslosigkeit",
+    "3": "Schwierigkeiten, ein- oder durchzuschlafen, oder vermehrter Schlaf",
+    "4": "Müdigkeit oder Gefühl, keine Energie zu haben",
+    "5": "Verminderter Appetit oder übermäßiges Bedürfnis zu essen",
+    "6": "Schlechte Meinung von sich selbst; Gefühl, ein Versager zu sein oder die Familie enttäuscht zu haben",
+    "7": "Schwierigkeiten, sich auf etwas zu konzentrieren, z. B. beim Zeitungslesen oder Fernsehen",
+    "8": "Waren Ihre Bewegungen oder Ihre Sprache so verlangsamt, dass es auch anderen auffallen würde? Oder waren Sie im Gegenteil „zappelig“ oder ruhelos und hatten dadurch einen stärkeren Bewegungsdrang als sonst?",
+    "9": "Gedanken, dass Sie lieber tot wären oder sich Leid zufügen möchten",
+    "difficulty": "Wenn eines oder mehrere der bisher in diesem Fragebogen beschriebenen Probleme bei Ihnen vorliegen, geben Sie bitte an, wie sehr diese Probleme es Ihnen erschwert haben, Ihre Arbeit zu tun, Ihren Haushalt zu regeln oder mit anderen Menschen zurecht zu kommen:"
+  },
+  "options": {
+    "0": "Überhaupt nicht",
+    "1": "An einzelnen Tagen",
+    "2": "An mehr als der Hälfte der Tage",
+    "3": "Beinahe jeden Tag"
+  },
+  "difficulty_options": {
+    "0": "Überhaupt nicht erschwert",
+    "1": "Etwas erschwert",
+    "2": "Stark erschwert",
+    "3": "Extrem erschwert"
+  }
+}

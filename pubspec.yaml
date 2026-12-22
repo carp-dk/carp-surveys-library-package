@@ -1,0 +1,56 @@
+name: carp_surveys_library_package
+description: >-
+  Ready-made surveys for Research Package and the CARP platform, such as WHO-5,
+  PHQ-9 and GAD-7, with translations, scoring, licences and references.
+version: 0.1.0
+homepage: https://carp.dk
+repository: https://github.com/carp-dk/carp_surveys_library_package
+issue_tracker: https://github.com/carp-dk/carp_surveys_library_package/issues
+topics:
+  - survey
+  - questionnaire
+  - health
+  - research
+  - carp
+
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  research_package: ^4.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  # Flutter does not include subfolders, so every survey needs its own line.
+  # A test fails if one is missing.
+  assets:
+    - assets/translations/common/
+    - assets/translations/audit/
+    - assets/translations/bfi10/
+    - assets/translations/cvd_event/
+    - assets/translations/daily_sleep/
+    - assets/translations/daily_stress/
+    - assets/translations/daily_symptoms/
+    - assets/translations/dass21/
+    - assets/translations/demographics/
+    - assets/translations/gad7/
+    - assets/translations/hrqol4/
+    - assets/translations/ipaq_sf/
+    - assets/translations/k6/
+    - assets/translations/nasa_tlx/
+    - assets/translations/peg/
+    - assets/translations/phq4/
+    - assets/translations/phq9/
+    - assets/translations/rses/
+    - assets/translations/sus/
+    - assets/translations/swls/
+    - assets/translations/who5/

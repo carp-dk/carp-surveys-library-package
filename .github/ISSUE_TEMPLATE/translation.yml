@@ -1,0 +1,39 @@
+name: Add or improve a translation
+description: Offer a new language, or report a mistake in a translation.
+labels: [translation]
+body:
+  - type: input
+    id: survey
+    attributes:
+      label: Survey
+      description: The id of the survey.
+      placeholder: who5
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: Swedish
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Where does the wording come from?
+      options:
+        - Published by the owner of the survey (official)
+        - Used in a study, or checked by a fluent speaker (community)
+        - Not checked yet (draft)
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link to the published translation, or who checked it.
+  - type: textarea
+    id: texts
+    attributes:
+      label: Texts
+      description: The translation, or the mistake and what it should be.

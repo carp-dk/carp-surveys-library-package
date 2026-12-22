@@ -1,0 +1,80 @@
+# Checks the package on every push and pull request to main. When a run for a
+# push to main passes, release.yml releases the version in pubspec.yaml if it
+# is new.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  # Cancel superseded pull request runs, but let every main run finish:
+  # release.yml releases from them.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  package:
+    name: Check the package
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Check formatting
+        run: dart format --output=none --set-exit-if-changed .
+
+      - name: Check file lengths
+        run: dart run tool/check_file_length.dart
+
+      - name: Analyze
+        run: flutter analyze lib test tool
+
+      # Includes the checks on translations and on the generated documentation.
+      - name: Run tests
+        run: flutter test
+
+      # Fails on any pub.dev warning, such as a version without a section in
+      # CHANGELOG.md, so a version that cannot be published is never merged.
+      - name: Validate package for pub.dev
+        run: flutter pub publish --dry-run
+
+  example:
+    name: Check the example app
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: example
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Analyze
+        run: flutter analyze
+
+      - name: Run tests
+        run: flutter test

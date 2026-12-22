@@ -1,0 +1,39 @@
+name: Something is wrong with a survey
+description: Report a wrong text, answer value, score or a crash.
+labels: [bug]
+body:
+  - type: input
+    id: survey
+    attributes:
+      label: Survey
+      description: The id of the survey, and the language if it matters.
+      placeholder: who5, Danish
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: What you see, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: >-
+        For a wrong text or score, a link to the published form or manual which
+        shows what it should be.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Of this package, Research Package and Flutter.
+      placeholder: 0.1.0, 4.0.2, 3.50.3
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce it
+      description: Code, steps or an error message. Leave out participant data.

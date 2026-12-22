@@ -1,0 +1,21 @@
+{
+  "title": "Encuesta sobre el sueño",
+  "description": "Cuéntanos cómo dormiste anoche.",
+  "introduction": "Dos preguntas cortas sobre cómo dormiste anoche.",
+  "items": {
+    "quality": "¿Qué tal dormiste anoche?",
+    "duration": "¿Cuántas horas dormiste anoche?"
+  },
+  "quality_options": {
+    "0": "Muy mal",
+    "1": "Mal",
+    "2": "Regular",
+    "3": "Bien",
+    "4": "Increíble"
+  },
+  "duration_options": {
+    "3": "Menos de 6 horas",
+    "2": "6-8 horas",
+    "1": "Más de 8 horas"
+  }
+}

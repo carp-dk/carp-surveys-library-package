@@ -1,0 +1,21 @@
+{
+  "title": "Søvnspørgeskema",
+  "description": "Fortæl os venligst, hvordan du sov i nat.",
+  "introduction": "To korte spørgsmål om, hvordan du sov i nat.",
+  "items": {
+    "quality": "Hvor godt sov du i nat?",
+    "duration": "Hvor mange timer sov du i nat?"
+  },
+  "quality_options": {
+    "0": "Meget dårligt",
+    "1": "Dårligt",
+    "2": "Neutralt",
+    "3": "Godt",
+    "4": "Fantastisk"
+  },
+  "duration_options": {
+    "3": "Mindre end 6 timer",
+    "2": "6-8 timer",
+    "1": "Mere end 8 timer"
+  }
+}

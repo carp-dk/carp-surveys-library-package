@@ -1,0 +1,20 @@
+{
+  "title": "WHO-5 Fragebogen zum Wohlbefinden",
+  "description": "Fünf Aussagen zu Ihrem Wohlbefinden in den letzten zwei Wochen.",
+  "introduction": "Die folgenden Aussagen betreffen Ihr Wohlbefinden in den letzten zwei Wochen. Bitte wählen Sie bei jeder Aussage die Antwort, die Ihrer Meinung nach am besten beschreibt, wie Sie sich in den letzten zwei Wochen gefühlt haben.",
+  "items": {
+    "1": "In den letzten zwei Wochen war ich froh und guter Laune",
+    "2": "In den letzten zwei Wochen habe ich mich ruhig und entspannt gefühlt",
+    "3": "In den letzten zwei Wochen habe ich mich energisch und aktiv gefühlt",
+    "4": "In den letzten zwei Wochen habe ich mich beim Aufwachen frisch und ausgeruht gefühlt",
+    "5": "In den letzten zwei Wochen war mein Alltag voller Dinge, die mich interessieren"
+  },
+  "options": {
+    "5": "Die ganze Zeit",
+    "4": "Meistens",
+    "3": "Etwas mehr als die Hälfte der Zeit",
+    "2": "Etwas weniger als die Hälfte der Zeit",
+    "1": "Ab und zu",
+    "0": "Zu keinem Zeitpunkt"
+  }
+}

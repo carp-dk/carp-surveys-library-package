@@ -1,0 +1,9 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Material moved to its own package in Flutter 3.47, but the example has to
+    # run on older versions of Flutter as well.
+    deprecated_member_use: ignore
+  exclude:
+    - build/**

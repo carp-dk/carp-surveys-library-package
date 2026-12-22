@@ -1,0 +1,17 @@
+{
+  "title": "Cuestionario de salud del paciente (PHQ-4)",
+  "description": "Cuatro preguntas sobre cómo se ha sentido durante las últimas 2 semanas.",
+  "introduction": "Durante las últimas 2 semanas ¿con qué frecuencia le ha molestado alguno de los siguientes problemas?",
+  "items": {
+    "1": "Sentirse nervioso/a, angustiado/a o muy tenso/a",
+    "2": "Ser incapaz de dejar de preocuparse o de controlar la preocupación",
+    "3": "Sensación de estar decaído/a, deprimido/a o desesperanzado/a",
+    "4": "Poco interés o alegría por hacer cosas"
+  },
+  "options": {
+    "0": "Nunca",
+    "1": "Varios días",
+    "2": "Más de la mitad de los días",
+    "3": "Casi cada día"
+  }
+}

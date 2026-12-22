@@ -1,0 +1,20 @@
+{
+  "title": "Indice de bien-être de l'OMS (WHO-5)",
+  "description": "Cinq affirmations sur ce que vous avez ressenti au cours des deux dernières semaines.",
+  "introduction": "Veuillez indiquer, pour chacune des cinq affirmations, laquelle se rapproche le plus de ce que vous avez ressenti au cours des deux dernières semaines.",
+  "items": {
+    "1": "Au cours des deux dernières semaines : Je me suis senti(e) bien et de bonne humeur",
+    "2": "Au cours des deux dernières semaines : Je me suis senti(e) calme et tranquille",
+    "3": "Au cours des deux dernières semaines : Je me suis senti(e) plein(e) d'énergie et vigoureux(se)",
+    "4": "Au cours des deux dernières semaines : Je me suis réveillé(e) en me sentant frais(che) et dispos(e)",
+    "5": "Au cours des deux dernières semaines : Ma vie quotidienne a été remplie de choses intéressantes"
+  },
+  "options": {
+    "5": "Tout le temps",
+    "4": "La plupart du temps",
+    "3": "Plus de la moitié du temps",
+    "2": "Moins de la moitié du temps",
+    "1": "De temps en temps",
+    "0": "Jamais"
+  }
+}

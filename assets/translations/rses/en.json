@@ -1,0 +1,23 @@
+{
+  "title": "Self-Esteem Scale",
+  "description": "Ten statements about your general feelings about yourself.",
+  "introduction": "Below is a list of statements dealing with your general feelings about yourself. Please indicate how strongly you agree or disagree with each statement.",
+  "items": {
+    "1": "On the whole, I am satisfied with myself.",
+    "2": "At times, I think I am no good at all.",
+    "3": "I feel that I have a number of good qualities.",
+    "4": "I am able to do things as well as most other people.",
+    "5": "I feel I do not have much to be proud of.",
+    "6": "I certainly feel useless at times.",
+    "7": "I feel that I'm a person of worth, at least on an equal plane with others.",
+    "8": "I wish I could have more respect for myself.",
+    "9": "All in all, I am inclined to feel that I am a failure.",
+    "10": "I take a positive attitude toward myself."
+  },
+  "options": {
+    "3": "Strongly agree",
+    "2": "Agree",
+    "1": "Disagree",
+    "0": "Strongly disagree"
+  }
+}

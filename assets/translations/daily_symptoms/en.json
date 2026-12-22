@@ -1,0 +1,23 @@
+{
+  "title": "Symptoms",
+  "description": "A short 1-item survey on your daily symptoms.",
+  "introduction": "One question about how you feel physically today. You can choose more than one answer.",
+  "items": {
+    "symptoms": "Do you have any of the following symptoms today?"
+  },
+  "options": {
+    "1": "None",
+    "2": "Fever (warmer than usual)",
+    "3": "Dry cough",
+    "4": "Wet cough",
+    "5": "Sore throat, runny or blocked nose",
+    "6": "Loss of taste and smell",
+    "7": "Difficulty breathing or feeling short of breath",
+    "8": "Tightness in your chest",
+    "9": "Dizziness, confusion or vertigo",
+    "10": "Headache",
+    "11": "Muscle aches",
+    "12": "Chills",
+    "13": "Prefer not to say"
+  }
+}
