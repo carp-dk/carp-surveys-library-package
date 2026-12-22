@@ -1,0 +1,15 @@
+{
+  "survey.daily_sleep.title": "Sleep Survey",
+  "survey.daily_sleep.description": "Please tell us how your sleep was last night.",
+  "survey.daily_sleep.introduction": "Two short questions about how you slept last night.",
+  "survey.daily_sleep.items.quality": "How well did you sleep last night?",
+  "survey.daily_sleep.items.duration": "How many hours did you sleep last night?",
+  "survey.daily_sleep.quality_options.0": "Very bad",
+  "survey.daily_sleep.quality_options.1": "Bad",
+  "survey.daily_sleep.quality_options.2": "Neutral",
+  "survey.daily_sleep.quality_options.3": "Good",
+  "survey.daily_sleep.quality_options.4": "Amazing",
+  "survey.daily_sleep.duration_options.3": "Less than 6 hours",
+  "survey.daily_sleep.duration_options.2": "6-8 hours",
+  "survey.daily_sleep.duration_options.1": "More than 8 hours"
+}

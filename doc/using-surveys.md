@@ -43,50 +43,9 @@ protocol.addTaskControl(
 This package does not depend on `carp_survey_package`, so that apps without sensing do not
 have to include it.
 
-## In a study with translations on the server
-
-A protocol only has the translation keys. If the app gets its texts from files such as
-`carp/lang/da.json`, add the texts of the surveys you use to those files. You can do that
-in the same Flutter test which creates the protocol:
-
-```dart
-Future<void> addSurveyTexts(
-  File file,
-  String language,
-  List<Survey> surveys,
-) async {
-  final loader = SurveyLocalizationLoader(surveys: surveys);
-  final studyTexts =
-      jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
-  final texts = {
-    ...await loader.load(Locale(language)),
-    ...studyTexts, // the study can override texts of the library
-  };
-  file.writeAsStringSync(const JsonEncoder.withIndent('  ').convert(texts));
-}
-```
-
-Start the test with `TestWidgetsFlutterBinding.ensureInitialized()`, which is needed to load
-the texts. The texts stay in the file once added, so delete the keys which start with
-`carp_surveys.` first to get newer ones.
-
-## Changing a text
-
-Use the same key in the texts of your app, and list its loader after the one of this
-package:
-
-```json
-{
-  "carp_surveys": {
-    "audit": {
-      "introduction": "A standard drink is one bottle of beer ..."
-    }
-  }
-}
-```
-
-Only change titles, descriptions and introductions. Changed questions are no longer the same
-instrument.
+A protocol only has the translation keys. [Translations in apps and
+studies](study-translations.md) shows how to add the texts to the files you upload, and how to
+change a text.
 
 ## Changing a task
 
@@ -129,17 +88,20 @@ score?.toJson(); // to upload with the answers
 
 Surveys in your app can use the same system, for example because
 [their licence](licensing.md) does not allow sharing them here. Extend `Survey` as in
-[adding a survey](adding-a-survey.md), and say where the texts are:
+[adding a survey](adding-a-survey.md). Put the texts in the translation files of your app, with
+keys such as `survey.<id>.title`, and say where these are:
 
 ```dart
 @override
-String get translationsPath => 'assets/surveys/$id';
+String get translationsPath => 'assets/lang';
 ```
+
+It can also have [images and video](media.md).
 
 Then add it to a catalogue and to the loader:
 
 ```dart
 const catalog = SurveyCatalog([...CarpSurveys.all, SleepinessSurvey()]);
 
-SurveyLocalizationLoader(surveys: catalog.surveys);
+SurveyLocalizationLoader(surveys: catalog.surveys, appLoaders: [...]);
 ```

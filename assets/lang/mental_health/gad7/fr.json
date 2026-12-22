@@ -1,0 +1,16 @@
+{
+  "survey.gad7.title": "Questionnaire sur l'anxiété (GAD-7)",
+  "survey.gad7.description": "Sept questions sur ce que vous avez ressenti au cours des 2 dernières semaines.",
+  "survey.gad7.introduction": "Au cours des 2 dernières semaines, selon quelle fréquence avez-vous été gêné(e) par les problèmes suivants ?",
+  "survey.gad7.items.1": "Un sentiment de nervosité, d'anxiété ou de tension",
+  "survey.gad7.items.2": "Une incapacité à arrêter de s'inquiéter ou à contrôler ses inquiétudes",
+  "survey.gad7.items.3": "Une inquiétude excessive à propos de différentes choses",
+  "survey.gad7.items.4": "Des difficultés à se détendre",
+  "survey.gad7.items.5": "Une agitation telle qu'il est difficile à tenir en place",
+  "survey.gad7.items.6": "Une tendance à être facilement contrarié(e) ou irritable",
+  "survey.gad7.items.7": "Un sentiment de peur comme si quelque chose de terrible risquait de se produire",
+  "survey.gad7.options.0": "Jamais",
+  "survey.gad7.options.1": "Plusieurs jours",
+  "survey.gad7.options.2": "Plus de la moitié du temps",
+  "survey.gad7.options.3": "Presque tous les jours"
+}

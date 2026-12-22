@@ -1,26 +1,44 @@
 # Translations
 
-The texts of a survey are in `assets/translations/<survey id>/`, with one JSON file per
-language. The file name is the two-letter language code, such as `da.json`.
+Every survey has a folder with one JSON file per language. The folders are grouped by the [home
+category](categories.md) of the survey, the same as the code:
 
-`en.json` is always there. It is used for every language a survey is not translated to.
+```text
+assets/lang/
+  common/                 Texts which all surveys share, such as the closing page
+  mental_health/
+    phq9/
+      da.json
+      en.json
+  wellbeing/
+    who5/
+      da.json
+      en.json
+```
+
+The file name is the two-letter language code. `en.json` is always there. It is used for every
+language a survey is not translated to.
+
+Apps and studies can replace any text, see [translations in apps and
+studies](study-translations.md).
 
 ## A translation file
 
+The files have the same format as the ones CARP studies upload to the server: a flat list, with
+the full key of every text.
+
 ```json
 {
-  "title": "WHO-5 Trivselsindeks",
-  "description": "Fem udsagn om, hvordan du har haft det ...",
-  "introduction": "Vælg venligst ved hvert af de 5 udsagn ...",
-  "items": {
-    "1": "I de sidste 2 uger har jeg været glad og i godt humør"
-  },
-  "options": {
-    "5": "Hele tiden",
-    "0": "På intet tidspunkt"
-  }
+  "survey.who5.title": "WHO-5 Trivselsindeks",
+  "survey.who5.description": "Fem udsagn om, hvordan du har haft det ...",
+  "survey.who5.introduction": "Vælg venligst ved hvert af de 5 udsagn ...",
+  "survey.who5.items.1": "I de sidste 2 uger har jeg været glad og i godt humør",
+  "survey.who5.options.5": "Hele tiden",
+  "survey.who5.options.0": "På intet tidspunkt"
 }
 ```
+
+A key is `survey.<survey id>.` and one of these:
 
 - `title` and `description` are shown in lists of tasks.
 - `introduction` is the text of the first page.
@@ -28,8 +46,10 @@ language. The file name is the two-letter language code, such as `da.json`.
 - `options` are the answers. The keys are the **values in the collected data**, so do not
   change them.
 
-Texts which all surveys share, such as the closing page, are in
-`assets/translations/common/`.
+The keys of shared texts start with `survey.common.`.
+
+A study needs one file per language with all its texts. The library [creates
+it](study-translations.md#in-a-study-on-the-server), so there is no need to copy these files.
 
 ## Adding a language to a survey
 

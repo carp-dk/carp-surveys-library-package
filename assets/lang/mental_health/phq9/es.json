@@ -1,0 +1,23 @@
+{
+  "survey.phq9.title": "Cuestionario de salud del paciente (PHQ-9)",
+  "survey.phq9.description": "Diez preguntas sobre cómo se ha sentido durante las últimas 2 semanas.",
+  "survey.phq9.introduction": "Durante las últimas 2 semanas ¿con qué frecuencia le ha molestado alguno de los siguientes problemas?",
+  "survey.phq9.items.1": "Poco interés o alegría por hacer cosas",
+  "survey.phq9.items.2": "Sensación de estar decaído/a, deprimido/a o desesperanzado/a",
+  "survey.phq9.items.3": "Problemas para quedarse dormido/a, para seguir durmiendo o dormir demasiado",
+  "survey.phq9.items.4": "Sensación de cansancio o de tener poca energía",
+  "survey.phq9.items.5": "Poco apetito o comer demasiado",
+  "survey.phq9.items.6": "Sentirse mal consigo mismo/a; sentir que es un/a fracasado/a o que ha decepcionado a su familia o a sí mismo/a",
+  "survey.phq9.items.7": "Problemas para concentrarse en algo, como leer el periódico o ver la televisión",
+  "survey.phq9.items.8": "Moverse o hablar tan despacio que los demás pueden haberlo notado. O lo contrario: estar tan inquieto/a o agitado/a que se ha estado moviendo de un lado a otro más de lo habitual",
+  "survey.phq9.items.9": "Pensamientos de que estaría mejor muerto/a o de querer hacerse daño de algún modo",
+  "survey.phq9.items.difficulty": "Si ha marcado alguno de los problemas de este cuestionario, ¿hasta qué punto estos problemas le han creado dificultades para hacer su trabajo, ocuparse de la casa o relacionarse con los demás?",
+  "survey.phq9.options.0": "Nunca",
+  "survey.phq9.options.1": "Varios días",
+  "survey.phq9.options.2": "Más de la mitad de los días",
+  "survey.phq9.options.3": "Casi cada día",
+  "survey.phq9.difficulty_options.0": "Ninguna dificultad",
+  "survey.phq9.difficulty_options.1": "Algunas dificultades",
+  "survey.phq9.difficulty_options.2": "Muchas dificultades",
+  "survey.phq9.difficulty_options.3": "Muchísimas dificultades"
+}

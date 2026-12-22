@@ -1,0 +1,19 @@
+{
+  "survey.daily_symptoms.title": "Symptoms",
+  "survey.daily_symptoms.description": "A short 1-item survey on your daily symptoms.",
+  "survey.daily_symptoms.introduction": "One question about how you feel physically today. You can choose more than one answer.",
+  "survey.daily_symptoms.items.symptoms": "Do you have any of the following symptoms today?",
+  "survey.daily_symptoms.options.1": "None",
+  "survey.daily_symptoms.options.2": "Fever (warmer than usual)",
+  "survey.daily_symptoms.options.3": "Dry cough",
+  "survey.daily_symptoms.options.4": "Wet cough",
+  "survey.daily_symptoms.options.5": "Sore throat, runny or blocked nose",
+  "survey.daily_symptoms.options.6": "Loss of taste and smell",
+  "survey.daily_symptoms.options.7": "Difficulty breathing or feeling short of breath",
+  "survey.daily_symptoms.options.8": "Tightness in your chest",
+  "survey.daily_symptoms.options.9": "Dizziness, confusion or vertigo",
+  "survey.daily_symptoms.options.10": "Headache",
+  "survey.daily_symptoms.options.11": "Muscle aches",
+  "survey.daily_symptoms.options.12": "Chills",
+  "survey.daily_symptoms.options.13": "Prefer not to say"
+}

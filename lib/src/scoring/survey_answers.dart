@@ -60,6 +60,7 @@ class SurveyAnswers {
     null => const [],
     num() => [answer],
     RPChoice() => [answer.value],
+    RPImageChoice() => _numbers(answer.value),
     String() => [?num.tryParse(answer.trim())],
     Map() => _numbers(answer['value']),
     Iterable() => [for (final part in answer) ..._numbers(part)],

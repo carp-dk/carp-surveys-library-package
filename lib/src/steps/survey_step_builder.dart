@@ -1,6 +1,7 @@
 import 'package:research_package/research_package.dart';
 
 import '../model/survey.dart';
+import 'media_paths.dart';
 
 /// Creates the steps of a [survey] with the right identifiers and texts.
 ///
@@ -53,10 +54,20 @@ class SurveyStepBuilder {
   /// A page which explains something before the next question.
   ///
   /// Its title and text are at `explanations.<item>` in the translation files.
-  RPInstructionStep explanation(String item) => RPInstructionStep(
+  /// The [image], [video] and [audio] are files in the media folder of the
+  /// survey, or web addresses.
+  RPInstructionStep explanation(
+    String item, {
+    String? image,
+    String? video,
+    String? audio,
+  }) => RPInstructionStep(
     identifier: survey.stepId(item),
     title: survey.textKey('explanations.$item.title'),
     text: survey.textKey('explanations.$item.text'),
+    imagePath: image == null ? null : survey.mediaFile(image),
+    videoPath: video == null ? null : survey.mediaFile(video),
+    audioPath: audio == null ? null : survey.audioPath(audio),
   );
 
   /// A question where one of the answers can be chosen.
@@ -85,6 +96,30 @@ class SurveyStepBuilder {
       answerStyle: RPChoiceAnswerStyle.MultipleChoice,
       choices: choices(values, options: options),
     ),
+  );
+
+  /// A question where one of the [images] can be chosen.
+  ///
+  /// [images] maps each answer value to a file in the media folder of the
+  /// survey. The text at `<options>.<value>` is shown below a chosen image.
+  RPQuestionStep imageChoice(
+    String item,
+    Map<int, String> images, {
+    String options = 'options',
+    String? footnote,
+  }) => question(
+    item,
+    RPImageChoiceAnswerFormat(
+      choices: [
+        for (final MapEntry(key: value, value: file) in images.entries)
+          RPImageChoice(
+            imageUrl: survey.choiceImagePath(file),
+            value: value,
+            description: survey.textKey('$options.$value'),
+          ),
+      ],
+    ),
+    footnote: footnote,
   );
 
   /// A question with any [format].

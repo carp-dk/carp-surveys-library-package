@@ -3,7 +3,10 @@
 #
 # release.yml starts this on the v<version> tag it creates. It can also be run
 # by hand from the Actions tab, on a tag, to retry a failed publish - but only
-# for a commit which passed CI on main.
+# for a commit which passed CI on main. A version which is already on pub.dev,
+# such as the first one, only gets its GitHub release.
+#
+# doc/releasing.md has the settings this needs on pub.dev and GitHub.
 name: Publish
 
 on:
@@ -22,6 +25,8 @@ jobs:
     permissions:
       actions: read # look up CI runs
       contents: read # resolve the tag
+    outputs:
+      published: ${{ steps.pub-dev.outputs.published }}
     steps:
       - name: Check the tag is a version whose commit passed CI on main
         env:
@@ -41,9 +46,31 @@ jobs:
             exit 1
           fi
 
+      - name: Check whether the version is on pub.dev
+        id: pub-dev
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          package=https://pub.dev/api/packages/carp_surveys_library_package
+          status() { curl --silent --show-error --retry 3 --output /dev/null --write-out '%{http_code}' "$1"; }
+          case "$(status "$package"):$(status "$package/versions/${TAG#v}")" in
+            200:200)
+              echo "::notice::$TAG is already on pub.dev - only creating its GitHub release."
+              echo "published=true" >> "$GITHUB_OUTPUT" ;;
+            200:404)
+              echo "published=false" >> "$GITHUB_OUTPUT" ;;
+            404:*)
+              echo "::error::The first version has to be published by hand, see doc/releasing.md."
+              exit 1 ;;
+            *)
+              echo "::error::pub.dev did not answer as expected. Try again later."
+              exit 1 ;;
+          esac
+
   publish:
     name: Publish
     needs: verify
+    if: needs.verify.outputs.published == 'false'
     permissions:
       id-token: write # pub.dev authenticates the run with a GitHub OIDC token
     uses: dart-lang/setup-dart/.github/workflows/publish.yml@v1
@@ -52,7 +79,10 @@ jobs:
 
   github-release:
     name: Create GitHub release
-    needs: publish
+    needs: [verify, publish]
+    if: >-
+      !cancelled() &&
+      (needs.publish.result == 'success' || needs.verify.outputs.published == 'true')
     runs-on: ubuntu-latest
     permissions:
       contents: write # create the release

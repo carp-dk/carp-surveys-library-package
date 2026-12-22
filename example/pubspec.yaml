@@ -14,7 +14,8 @@ dependencies:
     sdk: flutter
   carp_surveys_library_package:
     path: ../
-  research_package: ^4.0.2
+  # As wide as in the library, or CI cannot install the oldest version.
+  research_package: ">=2.4.0 <5.0.0"
 
 dev_dependencies:
   flutter_test:
@@ -23,3 +24,6 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/lang/
+    - assets/surveys/mood/media/

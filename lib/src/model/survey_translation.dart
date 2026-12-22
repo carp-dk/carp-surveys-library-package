@@ -18,7 +18,7 @@ enum TranslationStatus {
 
 /// A language a survey is available in.
 ///
-/// The text is in `assets/translations/<survey id>/<languageCode>.json`.
+/// The texts are in `assets/lang/<category>/<survey id>/<languageCode>.json`.
 class SurveyTranslation {
   /// Creates a translation into [languageCode].
   const SurveyTranslation(this.languageCode, this.status, {this.source});

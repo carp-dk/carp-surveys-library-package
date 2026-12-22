@@ -1,0 +1,17 @@
+{
+  "survey.swls.title": "Livstilfredshed",
+  "survey.swls.description": "Fem udsagn om tilfredshed med livet som helhed.",
+  "survey.swls.introduction": "Nedenfor står fem udsagn om tilfredshed med livet som helhed. Tilkendegiv hvor enig eller uenig du er i hver af de fem påstande ved at vælge det svar, der passer bedst for dig. Vær venligst ærlig og åben i din besvarelse.",
+  "survey.swls.items.1": "På de fleste områder er mit liv tæt op ad mit ideal.",
+  "survey.swls.items.2": "Omstændighederne i mit liv er glimrende.",
+  "survey.swls.items.3": "Jeg er tilfreds med mit liv.",
+  "survey.swls.items.4": "Indtil nu har jeg fået de vigtige ting, som jeg ønsker i mit liv.",
+  "survey.swls.items.5": "Hvis jeg kunne leve mit liv forfra, ville jeg næsten intet forandre.",
+  "survey.swls.options.1": "Meget uenig",
+  "survey.swls.options.2": "Uenig",
+  "survey.swls.options.3": "Lidt uenig",
+  "survey.swls.options.4": "Hverken enig eller uenig",
+  "survey.swls.options.5": "Lidt enig",
+  "survey.swls.options.6": "Enig",
+  "survey.swls.options.7": "Meget enig"
+}

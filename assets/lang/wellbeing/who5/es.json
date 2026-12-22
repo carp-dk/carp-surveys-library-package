@@ -1,0 +1,16 @@
+{
+  "survey.who5.title": "Índice de Bienestar OMS-5",
+  "survey.who5.description": "Cinco afirmaciones sobre cómo se ha sentido durante las últimas dos semanas.",
+  "survey.who5.introduction": "Por favor, indique para cada una de las cinco afirmaciones cuál define mejor cómo se ha sentido usted durante las últimas dos semanas.",
+  "survey.who5.items.1": "Durante las últimas dos semanas: Me he sentido alegre y de buen humor",
+  "survey.who5.items.2": "Durante las últimas dos semanas: Me he sentido tranquilo y relajado",
+  "survey.who5.items.3": "Durante las últimas dos semanas: Me he sentido activo y enérgico",
+  "survey.who5.items.4": "Durante las últimas dos semanas: Me he despertado fresco y descansado",
+  "survey.who5.items.5": "Durante las últimas dos semanas: Mi vida cotidiana ha estado llena de cosas que me interesan",
+  "survey.who5.options.5": "Todo el tiempo",
+  "survey.who5.options.4": "La mayor parte del tiempo",
+  "survey.who5.options.3": "Más de la mitad del tiempo",
+  "survey.who5.options.2": "Menos de la mitad del tiempo",
+  "survey.who5.options.1": "De vez en cuando",
+  "survey.who5.options.0": "Nunca"
+}

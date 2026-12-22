@@ -1,0 +1,13 @@
+{
+  "survey.phq4.title": "Patient Health Questionnaire (PHQ-4)",
+  "survey.phq4.description": "Four questions about how you have been feeling over the last 2 weeks.",
+  "survey.phq4.introduction": "Over the last 2 weeks, how often have you been bothered by the following problems?",
+  "survey.phq4.items.1": "Feeling nervous, anxious or on edge",
+  "survey.phq4.items.2": "Not being able to stop or control worrying",
+  "survey.phq4.items.3": "Feeling down, depressed or hopeless",
+  "survey.phq4.items.4": "Little interest or pleasure in doing things",
+  "survey.phq4.options.0": "Not at all",
+  "survey.phq4.options.1": "Several days",
+  "survey.phq4.options.2": "More than half the days",
+  "survey.phq4.options.3": "Nearly every day"
+}

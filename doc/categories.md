@@ -14,7 +14,8 @@ category: SurveyCategory.mentalHealth,
 sharedCategories: {SurveyCategory.stress},
 ```
 
-Its code is in `lib/src/surveys/mental_health/`, and it shows up in both categories:
+Its code is in `lib/src/surveys/mental_health/`, its texts are in
+`assets/lang/mental_health/dass21/`, and it shows up in both categories:
 
 ```dart
 CarpSurveys.catalog.inCategory(SurveyCategory.stress);
@@ -46,8 +47,8 @@ CarpSurveys.catalog.inCategory(SurveyCategory.stress, includeShared: false);
    if the survey has a scale or a question about it.
 3. Most surveys need no more than two shared categories.
 
-The home category can change without breaking anything: move the file and change the
-metadata. Ids and data stay the same.
+The home category can change without breaking anything: move the file and the folder with the
+translations, and change the metadata and `pubspec.yaml`. Ids and data stay the same.
 
 ## Adding a category
 
@@ -55,7 +56,7 @@ Only add one if a new survey does not fit anywhere. Prefer a category which will
 more surveys later.
 
 1. Add a value to [`SurveyCategory`](../lib/src/model/survey_category.dart).
-2. Create the folder `lib/src/surveys/<category id>/`.
+2. Create the folders `lib/src/surveys/<category id>/` and `assets/lang/<category id>/`.
 3. Add it to the table above and to the one in the main [README](../README.md).
 
-A test checks that every survey is in the folder of its home category.
+Tests check that every survey and its translations are in the folder of the home category.

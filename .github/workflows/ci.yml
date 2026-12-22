@@ -54,6 +54,30 @@ jobs:
       - name: Validate package for pub.dev
         run: flutter pub publish --dry-run
 
+  oldest:
+    name: Check with the oldest Research Package
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      # Not with "pub downgrade", which also picks versions of other packages
+      # that do not work with the current version of Flutter.
+      - name: Install the oldest version pubspec.yaml allows
+        run: flutter pub add research_package:2.4.0
+
+      - name: Analyze
+        run: flutter analyze lib test
+
+      - name: Run tests
+        run: flutter test
+
   example:
     name: Check the example app
     runs-on: ubuntu-latest

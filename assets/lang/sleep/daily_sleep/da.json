@@ -1,0 +1,15 @@
+{
+  "survey.daily_sleep.title": "Søvnspørgeskema",
+  "survey.daily_sleep.description": "Fortæl os venligst, hvordan du sov i nat.",
+  "survey.daily_sleep.introduction": "To korte spørgsmål om, hvordan du sov i nat.",
+  "survey.daily_sleep.items.quality": "Hvor godt sov du i nat?",
+  "survey.daily_sleep.items.duration": "Hvor mange timer sov du i nat?",
+  "survey.daily_sleep.quality_options.0": "Meget dårligt",
+  "survey.daily_sleep.quality_options.1": "Dårligt",
+  "survey.daily_sleep.quality_options.2": "Neutralt",
+  "survey.daily_sleep.quality_options.3": "Godt",
+  "survey.daily_sleep.quality_options.4": "Fantastisk",
+  "survey.daily_sleep.duration_options.3": "Mindre end 6 timer",
+  "survey.daily_sleep.duration_options.2": "6-8 timer",
+  "survey.daily_sleep.duration_options.1": "Mere end 8 timer"
+}

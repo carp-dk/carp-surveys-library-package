@@ -17,8 +17,8 @@ the survey [to your own app](using-surveys.md#your-own-surveys) instead.
 
 ## 3. Write the texts
 
-Create `assets/translations/<id>/en.json`, with the exact wording of the published form.
-The format is in [translations](translations.md#a-translation-file).
+Create `assets/lang/<category>/<id>/en.json`, with the exact wording of the published form.
+The keys start with `survey.<id>.`, see [translations](translations.md#a-translation-file).
 
 Add the folder to `assets` in `pubspec.yaml`. Flutter does not include subfolders by itself.
 
@@ -77,12 +77,14 @@ final class Ex2Survey extends Survey {
 | --- | --- |
 | `singleChoice`, `multipleChoice` | Answers from a list. Use the values of the published form |
 | `question` | Any other answer format, such as a number, text or slider |
-| `explanation` | A page with text between questions |
+| `imageChoice` | Pictures as answers |
+| `explanation` | A page between questions, with text and an image, video or sound |
 | `task` | The whole survey, with a first and a last page |
 | `branchingTask` | The same, where some answers skip questions |
 
 Good to know:
 
+- **Images and video** need a few more steps, see [media](media.md).
 - **Do not use a slider if 0 is a likely answer.** Research Package only stores the answer
   once the slider has moved. Use a list, as in `peg`, or show a hint, as in `nasa_tlx`.
 - **Repeat the question if an item makes no sense without it.** Pass

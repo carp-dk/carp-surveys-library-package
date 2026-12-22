@@ -5,6 +5,7 @@ import '../scoring/survey_answers.dart';
 import '../scoring/survey_score.dart';
 import '../scoring/survey_scorer.dart';
 import '../steps/survey_step_builder.dart';
+import 'survey_media.dart';
 import 'survey_metadata.dart';
 
 /// A ready-made survey.
@@ -19,12 +20,16 @@ abstract class Survey {
   /// Allows subclasses to be constant.
   const Survey();
 
-  /// The start of every translation key in this package.
-  static const translationNamespace = 'carp_surveys';
+  /// The start of every translation key, as in the files of CARP studies.
+  static const translationNamespace = 'survey';
 
   /// The folder with the translations which come with this package.
   static const packageTranslationsPath =
-      'packages/carp_surveys_library_package/assets/translations';
+      'packages/carp_surveys_library_package/assets/lang';
+
+  /// The folder with the images and videos which come with this package.
+  static const packageMediaPath =
+      'packages/carp_surveys_library_package/assets/media';
 
   /// Name, categories, licence, references and languages of the survey.
   SurveyMetadata get metadata;
@@ -39,8 +44,16 @@ abstract class Survey {
 
   /// The asset folder with one `<languageCode>.json` file per language.
   ///
+  /// The files have the full [textKey] of every text. Override this for surveys
+  /// which are not part of this package, for example with `assets/lang` if the
+  /// texts are in the files of the app.
+  String get translationsPath =>
+      '$packageTranslationsPath/${metadata.category.id}/$id';
+
+  /// The asset folder with the images and videos of the survey.
+  ///
   /// Override this for surveys which are not part of this package.
-  String get translationsPath => '$packageTranslationsPath/$id';
+  String get mediaPath => '$packageMediaPath/$id';
 
   /// The unique identifier, which is also the identifier of the task.
   String get id => metadata.id;
@@ -57,8 +70,12 @@ abstract class Survey {
   /// A suggestion for how long the survey stays available to a participant.
   Duration get expire => metadata.expire;
 
-  /// The full translation key of the text at [path] in the translation files.
+  /// The translation key of the text at [path], such as `survey.who5.items.1`.
   String textKey(String path) => '$translationNamespace.$id.$path';
+
+  /// The full path of [file] in [mediaPath], or [file] if it is a web address.
+  String mediaFile(String file) =>
+      SurveyMedia.isWebAddress(file) ? file : '$mediaPath/$file';
 
   /// The step identifier of [item], which is also its key in the results.
   String stepId(String item) => '${id}_$item';

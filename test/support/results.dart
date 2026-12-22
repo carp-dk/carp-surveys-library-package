@@ -53,6 +53,9 @@ Object? _asGivenByTheUi(RPQuestionStep step, Object? answer) =>
         for (final value in answer is List ? answer : [answer])
           format.choices.singleWhere((choice) => choice.value == value),
       ],
+      final RPImageChoiceAnswerFormat format => format.choices.singleWhere(
+        (choice) => choice.value == answer,
+      ),
       RPIntegerAnswerFormat() => '$answer',
       RPSliderAnswerFormat() => (answer as num).toDouble(),
       _ => answer,

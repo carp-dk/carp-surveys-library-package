@@ -1,0 +1,20 @@
+{
+  "survey.bfi10.title": "Personlighedsspørgeskema",
+  "survey.bfi10.description": "Ti udsagn om din personlighed.",
+  "survey.bfi10.introduction": "Hvor godt beskriver følgende udsagn din personlighed?",
+  "survey.bfi10.items.1": "Jeg ser mig selv som en, der er reserveret.",
+  "survey.bfi10.items.2": "Jeg ser mig selv som en, der generelt stoler på andre.",
+  "survey.bfi10.items.3": "Jeg ser mig selv som en, der har tendens til at være doven.",
+  "survey.bfi10.items.4": "Jeg ser mig selv som en, der er afslappet og håndterer stress godt.",
+  "survey.bfi10.items.5": "Jeg ser mig selv som en, der har få kunstneriske interesser.",
+  "survey.bfi10.items.6": "Jeg ser mig selv som en, der er udadvendt og social.",
+  "survey.bfi10.items.7": "Jeg ser mig selv som en, der har tendens til at finde fejl hos andre.",
+  "survey.bfi10.items.8": "Jeg ser mig selv som en, der udfører sit arbejde grundigt.",
+  "survey.bfi10.items.9": "Jeg ser mig selv som en, der let bliver nervøs.",
+  "survey.bfi10.items.10": "Jeg ser mig selv som en, der har en aktiv fantasi.",
+  "survey.bfi10.options.1": "Meget uenig",
+  "survey.bfi10.options.2": "Uenig",
+  "survey.bfi10.options.3": "Neutral",
+  "survey.bfi10.options.4": "Enig",
+  "survey.bfi10.options.5": "Meget enig"
+}

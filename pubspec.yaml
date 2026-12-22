@@ -4,8 +4,8 @@ description: >-
   PHQ-9 and GAD-7, with translations, scoring, licences and references.
 version: 0.1.0
 homepage: https://carp.dk
-repository: https://github.com/carp-dk/carp_surveys_library_package
-issue_tracker: https://github.com/carp-dk/carp_surveys_library_package/issues
+repository: https://github.com/carp-dk/carp-surveys-library-package
+issue_tracker: https://github.com/carp-dk/carp-surveys-library-package/issues
 topics:
   - survey
   - questionnaire
@@ -20,7 +20,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  research_package: ^4.0.2
+  # The oldest version is the one CARP apps still use. CI tests both ends.
+  research_package: ">=2.4.0 <5.0.0"
 
 dev_dependencies:
   flutter_test:
@@ -28,29 +29,31 @@ dev_dependencies:
   flutter_localizations:
     sdk: flutter
   flutter_lints: ^6.0.0
+  # Research Package 2 needs this theme to show anything.
+  carp_themes_package: ">=0.0.5 <1.0.0"
 
 flutter:
   # Flutter does not include subfolders, so every survey needs its own line.
   # A test fails if one is missing.
   assets:
-    - assets/translations/common/
-    - assets/translations/audit/
-    - assets/translations/bfi10/
-    - assets/translations/cvd_event/
-    - assets/translations/daily_sleep/
-    - assets/translations/daily_stress/
-    - assets/translations/daily_symptoms/
-    - assets/translations/dass21/
-    - assets/translations/demographics/
-    - assets/translations/gad7/
-    - assets/translations/hrqol4/
-    - assets/translations/ipaq_sf/
-    - assets/translations/k6/
-    - assets/translations/nasa_tlx/
-    - assets/translations/peg/
-    - assets/translations/phq4/
-    - assets/translations/phq9/
-    - assets/translations/rses/
-    - assets/translations/sus/
-    - assets/translations/swls/
-    - assets/translations/who5/
+    - assets/lang/common/
+    - assets/lang/background/demographics/
+    - assets/lang/lifestyle/audit/
+    - assets/lang/lifestyle/ipaq_sf/
+    - assets/lang/mental_health/dass21/
+    - assets/lang/mental_health/gad7/
+    - assets/lang/mental_health/k6/
+    - assets/lang/mental_health/phq4/
+    - assets/lang/mental_health/phq9/
+    - assets/lang/personality/bfi10/
+    - assets/lang/personality/rses/
+    - assets/lang/physical_health/cvd_event/
+    - assets/lang/physical_health/daily_symptoms/
+    - assets/lang/physical_health/peg/
+    - assets/lang/sleep/daily_sleep/
+    - assets/lang/stress/daily_stress/
+    - assets/lang/usability/nasa_tlx/
+    - assets/lang/usability/sus/
+    - assets/lang/wellbeing/hrqol4/
+    - assets/lang/wellbeing/swls/
+    - assets/lang/wellbeing/who5/

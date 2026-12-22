@@ -1,0 +1,13 @@
+{
+  "survey.nasa_tlx.title": "Task Load Index (NASA-TLX)",
+  "survey.nasa_tlx.description": "Six ratings of the workload you experienced during a task.",
+  "survey.nasa_tlx.introduction": "Please rate the workload you experienced during the task you have just completed.",
+  "survey.nasa_tlx.items.mental_demand": "Mental demand: How mentally demanding was the task?",
+  "survey.nasa_tlx.items.physical_demand": "Physical demand: How physically demanding was the task?",
+  "survey.nasa_tlx.items.temporal_demand": "Temporal demand: How hurried or rushed was the pace of the task?",
+  "survey.nasa_tlx.items.performance": "Performance: How successful were you in accomplishing what you were asked to do?",
+  "survey.nasa_tlx.items.effort": "Effort: How hard did you have to work to accomplish your level of performance?",
+  "survey.nasa_tlx.items.frustration": "Frustration: How insecure, discouraged, irritated, stressed, and annoyed were you?",
+  "survey.nasa_tlx.rating_hint": "0 = Very low, 100 = Very high. Move the slider to answer. To choose 0, move it and slide it back.",
+  "survey.nasa_tlx.performance_hint": "0 = Perfect, 100 = Failure. Move the slider to answer. To choose 0, move it and slide it back."
+}

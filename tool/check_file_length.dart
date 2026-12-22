@@ -6,7 +6,7 @@ const maxLines = 200;
 /// Files which are not written by hand.
 final _ignoredFiles = RegExp(r'(\.lock|\.iml|\.svg|\.png|\.DS_Store)$');
 
-/// Folders with files which are not written by hand.
+/// Folders with files which are not written by hand, or can be longer.
 const _ignoredFolders = {
   '.dart_tool',
   '.git',
@@ -20,6 +20,8 @@ const _ignoredFolders = {
   'macos',
   'web',
   'windows',
+  // The translations, as a long questionnaire cannot be split.
+  'lang',
 };
 
 /// Fails if a file has more than [maxLines] lines.

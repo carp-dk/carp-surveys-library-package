@@ -12,6 +12,7 @@
 
 - [ ] The terms of use allow sharing it in an open source app, with a link
 - [ ] The wording and the answer values match the published form
+- [ ] Images and video are listed in the metadata, and their terms allow sharing them
 - [ ] The scoring is tested with an example worked out by hand
 - [ ] A second person compared it with the published form
 

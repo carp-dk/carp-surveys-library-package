@@ -2,6 +2,7 @@ import 'package:carp_surveys_library_package/carp_surveys_library_package.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:research_package/research_package.dart';
 
+import '../support/app_survey.dart';
 import '../support/results.dart';
 
 void main() {
@@ -30,6 +31,12 @@ void main() {
           'symptoms': [3, 10],
         });
         expect(read(survey, convert(result)).all('symptoms'), [3, 10]);
+      });
+
+      test('reads chosen images', () {
+        const survey = AppSurvey();
+        final result = resultOf(survey, {'mood': 2});
+        expect(read(survey, convert(result))['mood'], 2);
       });
 
       test('reads whole numbers, which are stored as text', () {

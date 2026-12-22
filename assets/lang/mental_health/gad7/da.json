@@ -1,0 +1,16 @@
+{
+  "survey.gad7.title": "Spørgeskema om angst (GAD-7)",
+  "survey.gad7.description": "Syv spørgsmål om, hvordan du har haft det de seneste 2 uger.",
+  "survey.gad7.introduction": "Hvor ofte i de sidste 14 dage har du været generet af følgende problemer?",
+  "survey.gad7.items.1": "Følt dig nervøs, ængstelig eller anspændt",
+  "survey.gad7.items.2": "Ikke kunnet holde op med at bekymre dig eller ikke kunnet styre din bekymring",
+  "survey.gad7.items.3": "Bekymret dig for meget om alt muligt",
+  "survey.gad7.items.4": "Haft svært ved at slappe af",
+  "survey.gad7.items.5": "Været så rastløs, at du har haft svært ved at sidde stille",
+  "survey.gad7.items.6": "Haft let ved at blive sur eller irritabel",
+  "survey.gad7.items.7": "Været bange, som om noget frygteligt kunne ske",
+  "survey.gad7.options.0": "Slet ikke",
+  "survey.gad7.options.1": "Flere dage",
+  "survey.gad7.options.2": "Mere end halvdelen af dagene",
+  "survey.gad7.options.3": "Næsten hver dag"
+}

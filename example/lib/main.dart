@@ -4,6 +4,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:research_package/research_package.dart';
 
 import 'catalog_page.dart';
+import 'mood_survey.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -20,6 +21,9 @@ const languages = {
   'fr': 'Français',
 };
 
+/// The surveys of the library, and one of this app.
+const catalog = SurveyCatalog([...CarpSurveys.all, MoodSurvey()]);
+
 class ExampleApp extends StatefulWidget {
   const ExampleApp({super.key});
 
@@ -30,9 +34,17 @@ class ExampleApp extends StatefulWidget {
 class _ExampleAppState extends State<ExampleApp> {
   var _language = 'en';
 
-  /// Loads the texts of the surveys, and of Research Package itself.
-  final _surveyTexts = RPLocalizationsDelegate(
-    loaders: [const SurveyLocalizationLoader()],
+  /// Loads the texts of this app, and the ones of the library for everything
+  /// the app does not translate itself.
+  ///
+  /// In a CARP study, also add the loader which downloads the translations.
+  final _texts = RPLocalizationsDelegate(
+    loaders: [
+      SurveyLocalizationLoader(
+        surveys: catalog.surveys,
+        appLoaders: const [AssetLocalizationLoader()],
+      ),
+    ],
   );
 
   @override
@@ -41,10 +53,7 @@ class _ExampleAppState extends State<ExampleApp> {
     theme: ThemeData(colorSchemeSeed: const Color(0xFF006398)),
     locale: Locale(_language),
     supportedLocales: [for (final code in languages.keys) Locale(code)],
-    localizationsDelegates: [
-      _surveyTexts,
-      ...GlobalMaterialLocalizations.delegates,
-    ],
+    localizationsDelegates: [_texts, ...GlobalMaterialLocalizations.delegates],
     home: CatalogPage(
       language: _language,
       onLanguageChanged: (language) => setState(() => _language = language),

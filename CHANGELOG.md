@@ -16,4 +16,10 @@ First version.
 - Texts in English, and in Danish, German, Spanish and French where a translation
   with a known source was available.
 - `CarpSurveys.catalog` to find surveys by category, language or id.
-- `SurveyLocalizationLoader` to load the texts, with English as the fallback.
+- `SurveyLocalizationLoader` to load the texts. The ones of the app or study come
+  first, then the ones of the library, with English as the fallback. It also creates
+  the translation files a study uploads, and lists what is not translated.
+- Translation files in the flat format of CARP studies, with keys such as
+  `survey.who5.title`, in a folder per category and survey.
+- Images, video and sound in surveys, and pictures as answers.
+- Works with Research Package 2.4 and newer.

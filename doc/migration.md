@@ -12,8 +12,10 @@ a copy:
    | `title`, `description` | The same, as translation keys |
    | `minutesToComplete`, `expire` | The same |
 
-3. Load the texts, as described in [using the surveys](using-surveys.md).
-4. Delete the old texts from the translation files of the study.
+3. Load the texts, and add them to the files you upload, as described in [translations in apps
+   and studies](study-translations.md).
+4. Delete the old texts from the translation files of the study. Some have the same key as in
+   the library, such as `survey.who5.title`, and would be shown instead.
 
 > [!CAUTION]
 > Do not switch while a study is collecting data. Task and step ids are different, so the

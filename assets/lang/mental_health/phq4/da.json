@@ -1,0 +1,13 @@
+{
+  "survey.phq4.title": "Spørgeskema om helbred (PHQ-4)",
+  "survey.phq4.description": "Fire spørgsmål om, hvordan du har haft det de seneste 2 uger.",
+  "survey.phq4.introduction": "Inden for de seneste 2 uger, hvor ofte har du været generet af følgende problemer?",
+  "survey.phq4.items.1": "Følt dig nervøs, ængstelig eller anspændt",
+  "survey.phq4.items.2": "Ikke kunnet holde op med at bekymre dig eller ikke kunnet styre din bekymring",
+  "survey.phq4.items.3": "Følt dig nedtrykt, håbløs eller været deprimeret",
+  "survey.phq4.items.4": "Lille interesse i eller glæde ved at gøre ting",
+  "survey.phq4.options.0": "Slet ikke",
+  "survey.phq4.options.1": "Flere dage",
+  "survey.phq4.options.2": "Mere end halvdelen af dagene",
+  "survey.phq4.options.3": "Næsten hver dag"
+}

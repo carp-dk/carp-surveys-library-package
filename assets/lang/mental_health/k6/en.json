@@ -1,0 +1,16 @@
+{
+  "survey.k6.title": "Kessler Scale (K6)",
+  "survey.k6.description": "Six questions about how you have been feeling during the past 30 days.",
+  "survey.k6.introduction": "The following questions ask about how you have been feeling during the past 30 days.",
+  "survey.k6.items.1": "During the past 30 days, about how often did you feel nervous?",
+  "survey.k6.items.2": "During the past 30 days, about how often did you feel hopeless?",
+  "survey.k6.items.3": "During the past 30 days, about how often did you feel restless or fidgety?",
+  "survey.k6.items.4": "During the past 30 days, about how often did you feel so depressed that nothing could cheer you up?",
+  "survey.k6.items.5": "During the past 30 days, about how often did you feel that everything was an effort?",
+  "survey.k6.items.6": "During the past 30 days, about how often did you feel worthless?",
+  "survey.k6.options.4": "All of the time",
+  "survey.k6.options.3": "Most of the time",
+  "survey.k6.options.2": "Some of the time",
+  "survey.k6.options.1": "A little of the time",
+  "survey.k6.options.0": "None of the time"
+}
