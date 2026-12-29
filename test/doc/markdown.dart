@@ -5,6 +5,10 @@ const generatedNote =
     '<!-- Generated from the code. To change it, edit the survey and run:\n'
     '     flutter test --update-goldens test/doc -->';
 
+/// The section of this package on the documentation site.
+const documentation =
+    'https://docs.carp.dk/docs/flutter-plugins/surveys-library';
+
 /// A Markdown table.
 String table(List<String> header, Iterable<List<String>> rows) => [
   header,

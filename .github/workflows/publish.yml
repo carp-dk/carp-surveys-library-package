@@ -6,7 +6,8 @@
 # for a commit which passed CI on main. A version which is already on pub.dev,
 # such as the first one, only gets its GitHub release.
 #
-# doc/releasing.md has the settings this needs on pub.dev and GitHub.
+# The settings this needs on pub.dev and GitHub are described in
+# https://docs.carp.dk/docs/flutter-plugins/surveys-library/contributing/releasing
 name: Publish
 
 on:
@@ -60,7 +61,7 @@ jobs:
             200:404)
               echo "published=false" >> "$GITHUB_OUTPUT" ;;
             404:*)
-              echo "::error::The first version has to be published by hand, see doc/releasing.md."
+              echo "::error::The first version has to be published by hand, see https://docs.carp.dk/docs/flutter-plugins/surveys-library/contributing/releasing#set-up-publishing"
               exit 1 ;;
             *)
               echo "::error::pub.dev did not answer as expected. Try again later."

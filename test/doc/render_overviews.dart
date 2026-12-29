@@ -14,8 +14,8 @@ $generatedNote
 
 ${catalog.surveys.length} surveys in ${catalog.categories.length} categories.
 What the language statuses mean is explained in
-[translations](../translations.md), and how the categories work in
-[categories](../categories.md).
+[localization]($documentation/localization#translation-status), and how the
+categories work in [surveys]($documentation/surveys#categories).
 
 ${sections.join('\n\n')}
 ''';
@@ -43,25 +43,6 @@ String _category(SurveyCatalog catalog, SurveyCategory category) {
   ].join('\n\n');
 }
 
-/// The sources of all surveys.
-String renderReferences(SurveyCatalog catalog) {
-  final sections = catalog.surveys.map(
-    (survey) =>
-        '**[${survey.metadata.name}](surveys/${survey.id}.md)**\n\n'
-        '${bullets(survey.metadata.references.map(cite))}',
-  );
-  return '''
-$generatedNote
-
-# References
-
-Where the surveys come from. When you publish results, cite the first reference
-of every survey you used.
-
-${sections.join('\n\n')}
-''';
-}
-
 /// The terms of use of all surveys.
 String renderLicenses(SurveyCatalog catalog) {
   final rows = catalog.surveys.map((survey) {
@@ -84,7 +65,8 @@ $generatedNote
 The code of this package has the [MIT licence](LICENSE). The questionnaires do
 not: each one is under the terms below, and so are its texts in
 `assets/lang/`. How these terms were checked, and which surveys are left
-out because of their terms, is in [licensing](doc/licensing.md).
+out because of their terms, is in
+[licensing]($documentation/licensing).
 
 ${table(['Survey', 'Terms', 'Commercial use', 'Credit'], rows)}
 
